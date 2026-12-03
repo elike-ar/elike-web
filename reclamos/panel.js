@@ -346,6 +346,7 @@
       tabs() + '<div class="erc-top"><div class="erc-chips">' + chips + '</div>' +
       '<div class="erc-tools"><input id="erc-q" type="search" placeholder="Buscar: RT, cliente, teléfono, producto, técnico…" value="' + esc(S.q) + '">' +
       '<button class="erc-btn erc-btn--sec erc-btn--chico" data-acc="refrescar" title="Actualizar">↻</button>' +
+      '<button class="erc-btn erc-btn--sec erc-btn--chico" data-acc="cambiarPin" title="Cambiar el PIN del panel">Cambiar PIN</button>' +
       '<button class="erc-btn erc-btn--sec erc-btn--chico" data-acc="salir">Salir</button></div></div>' +
       '<div class="erc-list">' +
       (filas.length ? filas.map(fila).join('') : '<div class="erc-vacio">No hay reclamos con este filtro.</div>') +
@@ -669,7 +670,9 @@
       '<div class="erc-top"><div class="erc-chips">' + chips + '</div>' +
       '<div class="erc-tools"><input id="erc-rq" type="search" placeholder="Buscar: RP, RT, cliente, producto, técnico…" value="' + esc(S.rp.q) + '">' +
       '<button class="erc-btn erc-btn--sec erc-btn--chico" data-acc="refrescarRp" title="Actualizar">↻</button>' +
-      '<button class="erc-btn erc-btn--chico" data-acc="nuevoRp">+ Cargar reemplazo</button></div></div>' +
+      '<button class="erc-btn erc-btn--chico" data-acc="nuevoRp">+ Cargar reemplazo</button>' +
+      '<button class="erc-btn erc-btn--sec erc-btn--chico" data-acc="cambiarPin" title="Cambiar el PIN del panel">Cambiar PIN</button>' +
+      '</div></div>' +
       '<div class="erc-list">' + (filas.length ? filas.map(filaRp).join('') :
         '<div class="erc-vacio">' + (L.length ? 'No hay reemplazos con este filtro.' : 'Todavía no hay reemplazos registrados. Registralos desde la ficha de un reclamo o con "+ Cargar reemplazo".') + '</div>') +
       '</div>';
@@ -791,6 +794,59 @@
     document.body.appendChild(m);
   }
 
+  // ---------------------------------------------------------------- cambiar PIN
+  function abrirCambiarPin() {
+    var m = document.createElement('div');
+    m.className = 'erc erc-modal';
+    m.style.margin = '0';
+    m.innerHTML = '<form class="erc-modal-box" style="width:min(440px,100%)" id="erc-cpin">' +
+      '<div class="erc-dh"><h3>Cambiar PIN del panel</h3>' +
+      '<button type="button" class="erc-btn erc-btn--sec erc-btn--chico" data-cpin="cerrar">Cerrar ✕</button></div>' +
+      '<div class="erc-modal-body">' +
+      '<label for="erc-cp-actual">PIN actual</label><input id="erc-cp-actual" type="password" autocomplete="current-password" required>' +
+      '<label for="erc-cp-nuevo">PIN nuevo</label><input id="erc-cp-nuevo" type="password" autocomplete="new-password" required minlength="6" maxlength="20">' +
+      '<label for="erc-cp-rep">Repetí el PIN nuevo</label><input id="erc-cp-rep" type="password" autocomplete="new-password" required>' +
+      '<p class="erc-mut" style="font-size:13px;margin:10px 0 0">Entre 6 y 20 letras o números. Cambia el PIN para todos: en los otros equipos van a tener que entrar con el nuevo.</p>' +
+      '<div class="erc-error" id="erc-cp-err"></div></div>' +
+      '<div class="erc-modal-foot"><button type="button" class="erc-btn erc-btn--sec" data-cpin="cerrar">Cancelar</button>' +
+      '<button type="submit" class="erc-btn">Cambiar PIN</button></div></form>';
+    m.addEventListener('click', function (e) {
+      if (e.target === m || e.target.closest('[data-cpin="cerrar"]')) m.remove();
+    });
+    var err = m.querySelector('#erc-cp-err');
+    m.querySelector('#erc-cpin').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var actual = m.querySelector('#erc-cp-actual').value.trim().toUpperCase();
+      var nuevo = m.querySelector('#erc-cp-nuevo').value.trim().toUpperCase();
+      var rep = m.querySelector('#erc-cp-rep').value.trim().toUpperCase();
+      if (!/^[A-Z0-9]{6,20}$/.test(nuevo)) { err.textContent = 'El PIN nuevo tiene que tener entre 6 y 20 letras o números, sin espacios.'; return; }
+      if (nuevo !== rep) { err.textContent = 'Los dos PIN nuevos no coinciden.'; return; }
+      if (nuevo === actual) { err.textContent = 'El PIN nuevo es igual al actual.'; return; }
+      var b = m.querySelector('button[type="submit"]');
+      var recordado = false;
+      try { recordado = !!localStorage.getItem(LS_PIN); } catch (x) { /* nada */ }
+      var previo = S.pin;
+      b.disabled = true; b.innerHTML = '<span class="erc-spin"></span> Cambiando';
+      err.textContent = '';
+      api('cambiarPin', { pin: actual, nuevo: nuevo }).then(function () {
+        S.pin = nuevo;
+        guardarLocal(LS_PIN, nuevo, recordado);
+        m.remove();
+        toast('PIN cambiado ✓');
+      }).catch(function (x) {
+        // api() borra la sesión ante cualquier error que mencione "PIN": la sesión sigue siendo válida,
+        // así que se restaura, salvo que el panel haya quedado bloqueado.
+        if (/bloqueado/i.test(x.message)) { m.remove(); S.pin = ''; borrarLocal(LS_PIN); S.lista = []; pintarLogin(x.message); return; }
+        S.pin = previo;
+        guardarLocal(LS_PIN, previo, recordado);
+        err.textContent = /incorrecto/i.test(x.message) ? 'El PIN actual no es correcto.' : x.message;
+        b.disabled = false; b.textContent = 'Cambiar PIN';
+      });
+    });
+    document.body.appendChild(m);
+    m.querySelector('#erc-cp-actual').focus();
+  }
+
   // ---------------------------------------------------------------- eventos
   function onClick(e) {
     var t = e.target.closest('[data-filtro],[data-acc],[data-id],[data-asignar],[data-vincular],[data-desvincular],[data-vista],[data-rp],[data-rpfiltro]');
@@ -823,6 +879,7 @@
       else if (acc === 'nuevoRp') abrirRp({ fecha: hoyISO(), devolucion: 'Pendiente' });
       else if (acc === 'refrescarRp') { S.rp.lista = null; pintarReemplazos(); }
       else if (acc === 'rpDesdeReclamo') rpDesdeReclamo();
+      else if (acc === 'cambiarPin') abrirCambiarPin();
       return;
     }
     if (t.hasAttribute('data-id')) abrirDetalle(t.getAttribute('data-id'));

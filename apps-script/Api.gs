@@ -11,6 +11,7 @@
  *   después de 10 intentos fallidos).
  * - Lee la planilla de Instalaciones (sistema PRAXIS) en SOLO LECTURA: técnicos y
  *   solicitudes instaladas, para vincular cada reclamo con su instalación por teléfono.
+ * - accion 'cambiarPin' { pin: actual, nuevo }: cambia la propiedad PANEL_PIN desde el panel.
  * - Estados: Recibido → Derivada al técnico (genera el WhatsApp al técnico) → Resuelto / No procede.
  * - Los vínculos manuales (cuando el teléfono no coincide) se guardan en la hoja "Vínculos"
  *   de la planilla de Reclamos.
@@ -145,6 +146,17 @@ function api_(req) {
       }
       historial_(id, 'Instalación vinculada', num, '', txt_(req.quien, 40) || 'Panel');
       return enriquecer_(panelDetalle(pin, id));
+    }
+
+    case 'cambiarPin': { // botón "Cambiar PIN" del panel
+      verificarPin_(pin); // PIN actual (cuenta para el bloqueo por intentos fallidos)
+      const nuevo = String(req.nuevo || '').trim().toUpperCase();
+      if (!/^[A-Z0-9]{6,20}$/.test(nuevo)) throw new Error('El PIN nuevo tiene que tener entre 6 y 20 letras o números, sin espacios.');
+      if (nuevo === pin.trim().toUpperCase()) throw new Error('El PIN nuevo es igual al actual.');
+      PropertiesService.getScriptProperties().setProperty('PANEL_PIN', nuevo);
+      CacheService.getScriptCache().remove('pinfail');
+      console.log('PIN del panel cambiado por ' + (txt_(req.quien, 40) || 'Panel'));
+      return { cambiado: true };
     }
 
     default: {

@@ -60,7 +60,7 @@ Pestaña **Reemplazos de unidades** del panel y hoja **Reemplazos** de la planil
 
 - El PIN del panel (propiedad `PANEL_PIN` del Apps Script, 8 caracteres) se valida **en el servidor en cada acción**. Después de 10 intentos fallidos el panel se bloquea 10 minutos.
 - El código de este repo no tiene datos ni claves: los datos solo los devuelve el Apps Script con el PIN correcto.
-- Para cambiar el PIN: en la planilla de reclamos, menú del sistema → *Cambiar PIN* (o ejecutar `cambiarPin()`).
+- Para cambiar el PIN: botón **Cambiar PIN** del panel (pide el PIN actual; el nuevo tiene 6 a 20 letras o números y vale para todos los equipos). También se puede desde la planilla: menú *ELIKE Reclamos* → *Generar un PIN nuevo*, o editando la propiedad `PANEL_PIN` en Configuración del proyecto.
 
 ### Publicar un cambio
 
