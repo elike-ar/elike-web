@@ -4,7 +4,7 @@ Código propio de ELIKE que corre sobre la tienda de Tiendanube (elike.com.ar).
 
 ## Cargador — `elike.js`
 
-Es lo único que va en el sello del footer de Tiendanube (todas las páginas). Pesa ~2 KB y **no hace nada** fuera de estas rutas, que además marca con `noindex`:
+Es lo único que va en el sello del footer de Tiendanube (todas las páginas). En cualquier página, si la URL llega con un punto, coma, paréntesis, comillas o espacio pegado al final (típico de links pegados en WhatsApp: `elike.com.ar/solicitar-instalacion.`), redirige a la URL limpia en vez de mostrar el 404 de Tiendanube; también corrige errores de tipeo conocidos (`ALIAS`, ej. `/solicitar-instalaciones/`). Fuera de eso pesa ~2 KB y **no hace nada** salvo en estas rutas, que además marca con `noindex`:
 
 | Ruta | Qué muestra |
 |---|---|

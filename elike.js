@@ -5,10 +5,28 @@
  *   /reclamo/         → formulario de reclamo técnico para clientes (Apps Script embebido)
  *   /seguimiento/     → seguimiento del reclamo para clientes (Apps Script embebido)
  * En esas rutas agrega <meta name="robots" content="noindex,nofollow">.
+ * En todas las páginas: si la URL llega con un punto/coma/paréntesis/espacio pegado al final
+ * (típico de links pegados en WhatsApp), redirige a la URL limpia en vez de mostrar el 404.
  * Repo: github.com/elike-ar/elike-web
  */
 (function () {
   'use strict';
+
+  // Links que llegan "rotos" (sobre todo por WhatsApp): un punto, coma, paréntesis, comillas o espacio
+  // pegado al final de la URL hace que Tiendanube muestre "La página que estás buscando no existe".
+  // Se limpia y se redirige a la URL correcta. También corrige errores de tipeo conocidos (ALIAS).
+  var ALIAS = {
+    '/solicitar-instalaciones/': '/solicitar-instalacion/',
+    '/solicitar_instalacion/': '/solicitar-instalacion/',
+    '/solicitarinstalacion/': '/solicitar-instalacion/'
+  };
+  try {
+    var crudo = decodeURIComponent(location.pathname);
+    var limpio = crudo.replace(/[\s.,;:!?¡¿)\]}>'"»”’…]+$/, '');
+    if (limpio !== crudo && limpio.length > 1) limpio = limpio.replace(/\/?$/, '/');
+    limpio = ALIAS[limpio.toLowerCase().replace(/\/?$/, '/')] || limpio;
+    if (limpio !== crudo) { location.replace(encodeURI(limpio) + location.search + location.hash); return; }
+  } catch (e) { /* URL rara: se deja como está */ }
 
   var RUTAS = { '/panel-reclamos/': 'panel', '/reclamo/': 'formulario', '/seguimiento/': 'seguimiento' };
   var ruta = location.pathname.replace(/\/?$/, '/');
