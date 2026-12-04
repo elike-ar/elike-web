@@ -1,0 +1,35 @@
+name: Respaldo PRAXIS
+
+# Baja lo que PRAXIS sirve hoy para elike.com.ar y lo guarda en esta rama.
+# Corre al subir cambios a este archivo o al script, o a mano desde la pestaña Actions ("Run workflow").
+on:
+  push:
+    branches: [respaldo-praxis]
+    paths:
+      - .github/workflows/respaldo-praxis.yml
+      - respaldo-praxis/descargar.sh
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  respaldo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: respaldo-praxis
+      - name: Bajar archivos
+        run: bash respaldo-praxis/descargar.sh
+      - name: Guardar en la rama
+        run: |
+          git config user.name "respaldo-elike"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add respaldo-praxis
+          if git diff --cached --quiet; then
+            echo "Sin cambios desde el último respaldo."
+          else
+            git commit -m "Respaldo PRAXIS $(date -u +%F)"
+            git push origin HEAD:respaldo-praxis
+          fi

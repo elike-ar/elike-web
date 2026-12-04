@@ -1,0 +1,3248 @@
+{
+ "fuente": "Matriz Compatibilidad.xlsx — Gustavo, 17-09-2026",
+ "modelos": [
+  {
+   "sku": "LK0311",
+   "nombre": "Elike Dublin",
+   "que_es": "Tope de Gama, Full con IA. Maxima calidad y ultima tecnologia. Interactiva. Multiples alarmas.",
+   "mecanismo": "Automatico",
+   "espesor": "35-110",
+   "ingreso": "PROTEGIDO",
+   "barral": "minimo 15cm",
+   "mortaja": "6068",
+   "panel": "42x7",
+   "resistencia": "Polvo y Salpicaduras",
+   "facial": true,
+   "palma": true,
+   "huella": true,
+   "video": true,
+   "tecnologia": "WIFI",
+   "app": "Tuya",
+   "diferencia": "Reconocimiento Facial y Palma /cristla CNC/ IA / automatica / Tope de gama",
+   "img": "",
+   "url": "",
+   "precio": "",
+   "prof_mortaja": "9cm",
+   "perfil_mm": 90,
+   "uso": {
+    "protegida": true,
+    "expuesta": false,
+    "angosto": false,
+    "interior": false
+   },
+   "tipo_uso": "Protegida — Casa, Oficina, Airbnb"
+  },
+  {
+   "sku": "LK0257",
+   "nombre": "Elike Sevilla",
+   "que_es": "Gama media Automaticas. Full con Palma- Diseño Clasico. Excelente diseño, sobrio y elegante.",
+   "mecanismo": "Automatico",
+   "espesor": "35-110",
+   "ingreso": "PROTEGIDO",
+   "barral": "minimo 15cm",
+   "mortaja": "6068",
+   "panel": "42x7,5",
+   "resistencia": "Polvo y Salpicaduras",
+   "facial": true,
+   "palma": true,
+   "huella": true,
+   "video": true,
+   "tecnologia": "WIFI",
+   "app": "Tuya",
+   "diferencia": "La mas completa / automatica / reconocimiento facial y reconocimiento de palma",
+   "img": "http://acdn-us.mitiendanube.com/stores/007/098/438/products/sevilla-82d9f688019a0dcd0417724738325200-640-0.webp",
+   "url": "https://www.elike.com.ar/productos/cerradura-inteligente-elike-sevilla/",
+   "precio": "319900",
+   "prof_mortaja": "9cm",
+   "perfil_mm": 90,
+   "uso": {
+    "protegida": true,
+    "expuesta": false,
+    "angosto": false,
+    "interior": false
+   },
+   "tipo_uso": "Protegida — Casa, Oficina, Airbnb"
+  },
+  {
+   "sku": "Lk0276-B",
+   "nombre": "Elike Seul",
+   "que_es": "Linea Premium, Full con reconocimiento de Palma, Diseño Moderno, Alta calidad constructiva y maxima seguridada. Impermeable",
+   "mecanismo": "Automatico",
+   "espesor": "35-110",
+   "ingreso": "EXPUESTO Y PROTEGIDO",
+   "barral": "minimo 15cm",
+   "mortaja": "6068",
+   "panel": "42x7",
+   "resistencia": "Impermeable IP66",
+   "facial": true,
+   "palma": false,
+   "huella": true,
+   "video": true,
+   "tecnologia": "WIFI",
+   "app": "Tuya",
+   "diferencia": "Cierre automatico/ Full / Calidad / Diseño moderno / estructura reforzada/Impermeable/ Radar Sensor / Scaneo infrarojo",
+   "img": "",
+   "url": "",
+   "precio": "",
+   "prof_mortaja": "9cm",
+   "perfil_mm": 90,
+   "uso": {
+    "protegida": true,
+    "expuesta": true,
+    "angosto": false,
+    "interior": false
+   },
+   "tipo_uso": "Protegida · Expuesta a la lluvia — Casa, Oficina, Airbnb"
+  },
+  {
+   "sku": "Lk0276-S",
+   "nombre": "Elike Seul",
+   "que_es": "Linea Premium, Full con reconocimiento de Palma, Diseño Moderno, Alta calidad constructiva y maxima seguridad. Impermeable",
+   "mecanismo": "Automatico",
+   "espesor": "35-110",
+   "ingreso": "EXPUESTO Y PROTEGIDO",
+   "barral": "minimo 15cm",
+   "mortaja": "6068",
+   "panel": "42x7",
+   "resistencia": "Impermeable IP66",
+   "facial": true,
+   "palma": false,
+   "huella": true,
+   "video": true,
+   "tecnologia": "WIFI",
+   "app": "Tuya",
+   "diferencia": "Cierre automatico/ Full / Calidad / Diseño moderno / estructura reforzada/Impermeable/ Radar Sensor / Scaneo infrarojo",
+   "img": "",
+   "url": "",
+   "precio": "",
+   "prof_mortaja": "9cm",
+   "perfil_mm": 90,
+   "uso": {
+    "protegida": true,
+    "expuesta": true,
+    "angosto": false,
+    "interior": false
+   },
+   "tipo_uso": "Protegida · Expuesta a la lluvia — Casa, Oficina, Airbnb"
+  },
+  {
+   "sku": "LK0170",
+   "nombre": "Elike Roma",
+   "que_es": "Gama media Automaticas.Diseño Moderno. Con toda la tecnologia y altisima confiabilidad. Sobria y moderna.",
+   "mecanismo": "Automatico",
+   "espesor": "35-110",
+   "ingreso": "PROTEGIDO",
+   "barral": "minimo 15cm",
+   "mortaja": "6068",
+   "panel": "44x7,5",
+   "resistencia": "Polvo y Salpicaduras",
+   "facial": true,
+   "palma": false,
+   "huella": true,
+   "video": true,
+   "tecnologia": "WIFI",
+   "app": "Tuya",
+   "diferencia": "Reconocimiento Facial / automatica / linea full accesible",
+   "img": "http://acdn-us.mitiendanube.com/stores/007/098/438/products/roma-be442b00380ae580ef17724739626833-640-0.webp",
+   "url": "https://www.elike.com.ar/productos/cerradura-inteligente-elike-roma/",
+   "precio": "269000",
+   "prof_mortaja": "9cm",
+   "perfil_mm": 90,
+   "uso": {
+    "protegida": true,
+    "expuesta": false,
+    "angosto": false,
+    "interior": false
+   },
+   "tipo_uso": "Protegida — Casa, Oficina, Airbnb"
+  },
+  {
+   "sku": "LK0208",
+   "nombre": "Elike Monaco",
+   "que_es": "Entrada de gama para automaticas- Diseño Clasico. Full con reconocimiento facial. Tecnologia confiable y accesible.",
+   "mecanismo": "Automatico",
+   "espesor": "35-110",
+   "ingreso": "PROTEGIDO",
+   "barral": "minimo 15cm",
+   "mortaja": "6068",
+   "panel": "44x7,5",
+   "resistencia": "Polvo y Salpicaduras",
+   "facial": true,
+   "palma": false,
+   "huella": true,
+   "video": true,
+   "tecnologia": "WIFI",
+   "app": "Tuya",
+   "diferencia": "Reconocimiento Facial / automatica / linea full accesible",
+   "img": "http://acdn-us.mitiendanube.com/stores/007/098/438/products/lk0208a-6a26827e3b26fcdec017767951276823-640-0.webp",
+   "url": "https://www.elike.com.ar/productos/cerradura-inteligente-elike-monaco-reconocimiento-facial-3d-automatica-copia/",
+   "precio": "242000",
+   "prof_mortaja": "9cm",
+   "perfil_mm": 90,
+   "uso": {
+    "protegida": true,
+    "expuesta": false,
+    "angosto": false,
+    "interior": false
+   },
+   "tipo_uso": "Protegida — Casa, Oficina, Airbnb"
+  },
+  {
+   "sku": "Lk0196",
+   "nombre": "Elike Lisboa",
+   "que_es": "Entrada de gama para automaticas- Diseño Clasico. Full con reconocimiento facial. Tecnologia confiable y accesible.",
+   "mecanismo": "Automatico",
+   "espesor": "35-110",
+   "ingreso": "PROTEGIDO",
+   "barral": "minimo 15cm",
+   "mortaja": "6068",
+   "panel": "43x7,7",
+   "resistencia": "Polvo y Salpicaduras",
+   "facial": true,
+   "palma": false,
+   "huella": true,
+   "video": true,
+   "tecnologia": "WIFI",
+   "app": "Tuya",
+   "diferencia": "Reconocimiento Facial 3D / automatica / linea full pero accesible",
+   "img": "http://acdn-us.mitiendanube.com/stores/007/098/438/products/lisboa-0d06a39b97599207ce17724738570037-640-0.webp",
+   "url": "https://www.elike.com.ar/productos/cerradura-inteligente-elike-lisboa/",
+   "precio": "242000",
+   "prof_mortaja": "9cm",
+   "perfil_mm": 90,
+   "uso": {
+    "protegida": true,
+    "expuesta": false,
+    "angosto": false,
+    "interior": false
+   },
+   "tipo_uso": "Protegida — Casa, Oficina, Airbnb"
+  },
+  {
+   "sku": "LK0263",
+   "nombre": "Elike Berlin",
+   "que_es": "Entrada de gama para automaticas- Diseño Sobrio. Full con reconocimiento Palma. Tecnologia accesible.",
+   "mecanismo": "Automatico",
+   "espesor": "35-110",
+   "ingreso": "PROTEGIDO",
+   "barral": "minimo 15cm",
+   "mortaja": "6068",
+   "panel": "42x7",
+   "resistencia": "Polvo y Salpicaduras",
+   "facial": true,
+   "palma": false,
+   "huella": true,
+   "video": true,
+   "tecnologia": "WIFI",
+   "app": "Tuya",
+   "diferencia": "Reconocimiento Facial / automatica / linea full accesible",
+   "img": "",
+   "url": "",
+   "precio": "",
+   "prof_mortaja": "9cm",
+   "perfil_mm": 90,
+   "uso": {
+    "protegida": true,
+    "expuesta": false,
+    "angosto": false,
+    "interior": false
+   },
+   "tipo_uso": "Protegida — Casa, Oficina, Airbnb"
+  },
+  {
+   "sku": "L0135",
+   "nombre": "Elike Tokio VIP",
+   "que_es": "Linea Premium, Full, Diseño clasico, Alta calidad constructiva y larga durabilidad.",
+   "mecanismo": "Automatico",
+   "espesor": "35-110",
+   "ingreso": "PROTEGIDO",
+   "barral": "minimo 15cm",
+   "mortaja": "6068",
+   "panel": "41,5 X7,8",
+   "resistencia": "Polvo y Salpicaduras",
+   "facial": true,
+   "palma": false,
+   "huella": true,
+   "video": true,
+   "tecnologia": "WIFI",
+   "app": "Tuya",
+   "diferencia": "Cierre automatico/ Full / Calidad / Diseño /Estructura reforzada",
+   "img": "http://acdn-us.mitiendanube.com/stores/007/098/438/products/tokio-68b3988cd7adbc451c17724739798684-640-0.webp",
+   "url": "https://www.elike.com.ar/productos/cerradura-inteligente-elike-tokio/",
+   "precio": "419900",
+   "prof_mortaja": "9cm",
+   "perfil_mm": 90,
+   "uso": {
+    "protegida": true,
+    "expuesta": false,
+    "angosto": false,
+    "interior": false
+   },
+   "tipo_uso": "Protegida — Casa, Oficina, Airbnb"
+  },
+  {
+   "sku": "LK0109",
+   "nombre": "Elike Dubai Extreme",
+   "que_es": "Linea Premium, Full con reconocimiento de Palma, Diseño Moderno, Alta calidad constructiva.",
+   "mecanismo": "Automatico",
+   "espesor": "35-110",
+   "ingreso": "PROTEGIDO",
+   "barral": "minimo 15cm",
+   "mortaja": "6068",
+   "panel": "42x7",
+   "resistencia": "Polvo y Salpicaduras",
+   "facial": true,
+   "palma": false,
+   "huella": true,
+   "video": true,
+   "tecnologia": "WIFI",
+   "app": "Tuya",
+   "diferencia": "Cierre automatico/ Full / Calidad / Diseño moderno / estructura reforzada",
+   "img": "http://acdn-us.mitiendanube.com/stores/007/098/438/products/firefly_gemini-flash_modificar-a-formato-1-1-no-alterar-nada-mas-36067-6d056bbe7de16d520f17877517960577-640-0.webp",
+   "url": "https://www.elike.com.ar/productos/cerradura-inteligente-elike-dubai/",
+   "precio": "439500",
+   "prof_mortaja": "9cm",
+   "perfil_mm": 90,
+   "uso": {
+    "protegida": true,
+    "expuesta": false,
+    "angosto": false,
+    "interior": false
+   },
+   "tipo_uso": "Protegida — Casa, Oficina, Airbnb"
+  },
+  {
+   "sku": "LK0124",
+   "nombre": "Elike Londres Full",
+   "que_es": "Linea Premium, Diseño Elegante y con la ultima tecnologia. Full con reconocimiento de Palma. Maxima calidad constructiva y robustez",
+   "mecanismo": "Automatico",
+   "espesor": "35-110",
+   "ingreso": "PROTEGIDO",
+   "barral": "minimo 15cm",
+   "mortaja": "6068",
+   "panel": "45x7.8",
+   "resistencia": "Polvo y Salpicaduras",
+   "facial": true,
+   "palma": false,
+   "huella": true,
+   "video": true,
+   "tecnologia": "WIFI",
+   "app": "Tuya",
+   "diferencia": "Cierre automatico/ Full / Calidad / Diseño /Robustes",
+   "img": "http://acdn-us.mitiendanube.com/stores/007/098/438/products/londres-6d0ad1a61aeea72a9817724736345952-640-0.webp",
+   "url": "https://www.elike.com.ar/productos/cerradura-inteligente-elike-londres-reconocimiento-facial/",
+   "precio": "475900",
+   "prof_mortaja": "9cm",
+   "perfil_mm": 90,
+   "uso": {
+    "protegida": true,
+    "expuesta": false,
+    "angosto": false,
+    "interior": false
+   },
+   "tipo_uso": "Protegida — Casa, Oficina, Airbnb"
+  },
+  {
+   "sku": "LK0216",
+   "nombre": "Elike Venecia",
+   "que_es": "Linea Slim, para marco delgado. Elegante, automatica y con reconocimiento facial. Impemeable.",
+   "mecanismo": "Automatico",
+   "espesor": "35-60",
+   "ingreso": "EXPUESTO Y PROTEGIDO",
+   "barral": "minimo 10cm",
+   "mortaja": "3585",
+   "panel": "32x3,8",
+   "resistencia": "Impermeable IP66",
+   "facial": true,
+   "palma": false,
+   "huella": true,
+   "video": true,
+   "tecnologia": "WIFI",
+   "app": "Tuya",
+   "diferencia": "Reconocimiento Facial / automatica / puertas delgadas/ Impermeable / puertas corredizas o de abrir",
+   "img": "http://acdn-us.mitiendanube.com/stores/007/098/438/products/venecia-6f0eefa935a34171f517724738085033-640-0.webp",
+   "url": "https://www.elike.com.ar/productos/cerradura-inteligente-venecia-puerta-delgada-reconocimiento-facil/",
+   "precio": "319000",
+   "prof_mortaja": "5cm",
+   "perfil_mm": 50,
+   "uso": {
+    "protegida": true,
+    "expuesta": true,
+    "angosto": true,
+    "interior": false
+   },
+   "tipo_uso": "Protegida · Expuesta a la lluvia · Marco delgado — Casa, Oficina, Airbnb"
+  },
+  {
+   "sku": "LK0173",
+   "nombre": "Elike Niza",
+   "que_es": "La mas pequeña de las Automatica, elegante, confiable y de diseño compacto. Alta compatiblidad.",
+   "mecanismo": "Automatico",
+   "espesor": "35-110",
+   "ingreso": "PROTEGIDO",
+   "barral": "minimo 15cm",
+   "mortaja": "5050",
+   "panel": "26,5x5",
+   "resistencia": "Polvo y Salpicaduras",
+   "facial": false,
+   "palma": false,
+   "huella": true,
+   "video": false,
+   "tecnologia": "WIFI",
+   "app": "Tuya",
+   "diferencia": "Automatica / Diseño exclusivo / muy versatil/ tamaño ideal",
+   "img": "http://acdn-us.mitiendanube.com/stores/007/098/438/products/lk0173-d20225e23929207dde17755873135586-640-0.webp",
+   "url": "https://www.elike.com.ar/productos/cerradura-inteligente-elike-niza-automatica-diseno-unico-87oxd/",
+   "precio": "229000",
+   "prof_mortaja": "7cm",
+   "perfil_mm": 70,
+   "uso": {
+    "protegida": true,
+    "expuesta": false,
+    "angosto": false,
+    "interior": false
+   },
+   "tipo_uso": "Protegida — Casa, Oficina, Airbnb"
+  },
+  {
+   "sku": "LK0117",
+   "nombre": "Elike Paris",
+   "que_es": "Instalacion externa. Automatica e impermeable. Ideal para portones y rejas",
+   "mecanismo": "Automatico",
+   "espesor": "35-60",
+   "ingreso": "EXPUESTO",
+   "barral": "N/A",
+   "mortaja": "Magnetica",
+   "panel": "16,8x6,8",
+   "resistencia": "Impermeable IP66",
+   "facial": false,
+   "palma": false,
+   "huella": true,
+   "video": false,
+   "tecnologia": "WIFI",
+   "app": "Tuya",
+   "diferencia": "Puerta Exterior/Waterproof/ automatica",
+   "img": "http://acdn-us.mitiendanube.com/stores/007/098/438/products/paris-2c2e105564188263ad17703964692386-640-0.webp",
+   "url": "https://www.elike.com.ar/productos/cerradura-inteligente-elike-paris-automatica-impermeable/",
+   "precio": "248000",
+   "prof_mortaja": "N/A",
+   "perfil_mm": null,
+   "uso": {
+    "protegida": false,
+    "expuesta": true,
+    "angosto": false,
+    "interior": false
+   },
+   "tipo_uso": "Expuesta a la lluvia — Casa, Oficina, Airbnb"
+  },
+  {
+   "sku": "LK0192",
+   "nombre": "Elike Glasgow",
+   "que_es": "Semiautomatica Impermeable con Diseño Exclusivo",
+   "mecanismo": "Semiautomatico",
+   "espesor": "35-110",
+   "ingreso": "EXPUESTO Y PROTEGIDO",
+   "barral": "minimo 15cm",
+   "mortaja": "5050",
+   "panel": "28x6,5",
+   "resistencia": "Impermeable IP66",
+   "facial": false,
+   "palma": false,
+   "huella": true,
+   "video": false,
+   "tecnologia": "WIFI",
+   "app": "Tuya",
+   "diferencia": "Impermeable / Diseño unico",
+   "img": "http://acdn-us.mitiendanube.com/stores/007/098/438/products/glasgow-0739d4d8cb034d664717724739461167-640-0.webp",
+   "url": "https://www.elike.com.ar/productos/cerradura-inteligente-elike-glasgow-wifi-tuya-impermeable/",
+   "precio": "229900",
+   "prof_mortaja": "7cm",
+   "perfil_mm": 70,
+   "uso": {
+    "protegida": true,
+    "expuesta": true,
+    "angosto": false,
+    "interior": false
+   },
+   "tipo_uso": "Protegida · Expuesta a la lluvia — Casa, Oficina, Airbnb, Hoteles"
+  },
+  {
+   "sku": "LK0162-WF",
+   "nombre": "Elike Boston",
+   "que_es": "Para quienes buscan algo simple, confiable y accesible. Modelo compacto y versatil.",
+   "mecanismo": "Semiautomatico",
+   "espesor": "35-110",
+   "ingreso": "PROTEGIDO",
+   "barral": "minimo 15cm",
+   "mortaja": "5050",
+   "panel": "26,8x6,1",
+   "resistencia": "Polvo y Salpicaduras",
+   "facial": false,
+   "palma": false,
+   "huella": true,
+   "video": false,
+   "tecnologia": "WIFI",
+   "app": "Tuya",
+   "diferencia": "Practica / Versatil / accesible",
+   "img": "http://acdn-us.mitiendanube.com/stores/007/098/438/products/boston-6c2e5213d06c63dc2117724738958500-640-0.webp",
+   "url": "https://www.elike.com.ar/productos/cerradura-inteligente-elike-boston/",
+   "precio": "119900",
+   "prof_mortaja": "7cm",
+   "perfil_mm": 70,
+   "uso": {
+    "protegida": true,
+    "expuesta": false,
+    "angosto": false,
+    "interior": false
+   },
+   "tipo_uso": "Protegida — Casa, Oficina, Airbnb, Hoteles"
+  },
+  {
+   "sku": "LK0162-BT",
+   "nombre": "Elike Boston",
+   "que_es": "Para quienes buscan algo simple, confiable y accesible. Modelo compacto y versatil",
+   "mecanismo": "Semiautomatico",
+   "espesor": "35-110",
+   "ingreso": "PROTEGIDO",
+   "barral": "minimo 15cm",
+   "mortaja": "5050",
+   "panel": "26,8x6,1",
+   "resistencia": "Polvo y Salpicaduras",
+   "facial": false,
+   "palma": false,
+   "huella": true,
+   "video": false,
+   "tecnologia": "BLE",
+   "app": "TTLOCK",
+   "diferencia": "Practica / Versatil / accesible",
+   "img": "http://acdn-us.mitiendanube.com/stores/007/098/438/products/boston-6c2e5213d06c63dc2117724738958500-640-0.webp",
+   "url": "https://www.elike.com.ar/productos/cerradura-inteligente-elike-boston/",
+   "precio": "119900",
+   "prof_mortaja": "7cm",
+   "perfil_mm": 70,
+   "uso": {
+    "protegida": true,
+    "expuesta": false,
+    "angosto": false,
+    "interior": false
+   },
+   "tipo_uso": "Protegida — Casa, Oficina, Airbnb, Hoteles"
+  },
+  {
+   "sku": "LK0142-WF",
+   "nombre": "Elike Budapest",
+   "que_es": "Para quienes busca una opcion simple y robusta. Con Triple cierre y traba interna de privacidad.",
+   "mecanismo": "Semiautomatico",
+   "espesor": "35-60",
+   "ingreso": "PROTEGIDO",
+   "barral": "minimo 15cm",
+   "mortaja": "6068",
+   "panel": "38x7",
+   "resistencia": "Polvo y Salpicaduras",
+   "facial": false,
+   "palma": false,
+   "huella": true,
+   "video": false,
+   "tecnologia": "WIFI",
+   "app": "Tuya",
+   "diferencia": "Elegante -Robusta -Versatil",
+   "img": "http://acdn-us.mitiendanube.com/stores/007/098/438/products/budapest-c0691065cf5cc27fba17724735580436-640-0.webp",
+   "url": "https://www.elike.com.ar/productos/cerradura-inteligente-elike-budapest-wifi-y-bluetooth-reforzada/",
+   "precio": "138900",
+   "prof_mortaja": "9cm",
+   "perfil_mm": 90,
+   "uso": {
+    "protegida": true,
+    "expuesta": false,
+    "angosto": false,
+    "interior": false
+   },
+   "tipo_uso": "Protegida — Casa, Oficina, Airbnb, Interno"
+  },
+  {
+   "sku": "LK0142-BT",
+   "nombre": "Elike Budapest",
+   "que_es": "Para quienes busca una opcion simple y robusta. Con Triple cierre y traba interna de privacidad.",
+   "mecanismo": "Semiautomatico",
+   "espesor": "35-60",
+   "ingreso": "PROTEGIDO",
+   "barral": "minimo 15cm",
+   "mortaja": "6068",
+   "panel": "38x7",
+   "resistencia": "Polvo y Salpicaduras",
+   "facial": false,
+   "palma": false,
+   "huella": true,
+   "video": false,
+   "tecnologia": "BLE",
+   "app": "TTLOCK",
+   "diferencia": "Elegante -Robusta -Versatil",
+   "img": "http://acdn-us.mitiendanube.com/stores/007/098/438/products/budapest-c0691065cf5cc27fba17724735580436-640-0.webp",
+   "url": "https://www.elike.com.ar/productos/cerradura-inteligente-elike-budapest-wifi-y-bluetooth-reforzada/",
+   "precio": "138900",
+   "prof_mortaja": "9cm",
+   "perfil_mm": 90,
+   "uso": {
+    "protegida": true,
+    "expuesta": false,
+    "angosto": false,
+    "interior": false
+   },
+   "tipo_uso": "Protegida — Casa, Oficina, Airbnb, Interno"
+  },
+  {
+   "sku": "LK0113",
+   "nombre": "Elike Oslo",
+   "que_es": "Modelo Slim, elegante e impermeable. Para marcos angostos con cierre Batiente",
+   "mecanismo": "Semiautomatico",
+   "espesor": "35-60",
+   "ingreso": "EXPUESTO Y PROTEGIDO",
+   "barral": "minimo 10cm",
+   "mortaja": "3585",
+   "panel": "35x3,9",
+   "resistencia": "Impermeable IP66",
+   "facial": false,
+   "palma": false,
+   "huella": true,
+   "video": false,
+   "tecnologia": "WIFI",
+   "app": "Tuya",
+   "diferencia": "Puerta marco delgado / Waterproof",
+   "img": "http://acdn-us.mitiendanube.com/stores/007/098/438/products/oslo-94721073c575cbd16917724741246027-640-0.webp",
+   "url": "https://www.elike.com.ar/productos/cerradura-inteligente-elike/",
+   "precio": "269900",
+   "prof_mortaja": "5cm",
+   "perfil_mm": 50,
+   "uso": {
+    "protegida": true,
+    "expuesta": true,
+    "angosto": true,
+    "interior": false
+   },
+   "tipo_uso": "Protegida · Expuesta a la lluvia · Marco delgado — Casa, Oficina, Airbnb, Hoteles"
+  },
+  {
+   "sku": "LK0113-H",
+   "nombre": "Elike Oslo corrediza",
+   "que_es": "Modelo Slim, elegante e impermeable. Para marcos angostos con cierre Corrediza",
+   "mecanismo": "Semiautomatico",
+   "espesor": "35-60",
+   "ingreso": "EXPUESTO Y PROTEGIDO",
+   "barral": "minimo 10cm",
+   "mortaja": "3585",
+   "panel": "35x3,9",
+   "resistencia": "Impermeable IP66",
+   "facial": false,
+   "palma": false,
+   "huella": true,
+   "video": false,
+   "tecnologia": "WIFI",
+   "app": "Tuya",
+   "diferencia": "Puerta marco delgado / Waterproof",
+   "img": "http://acdn-us.mitiendanube.com/stores/007/098/438/products/oslo-94721073c575cbd16917724741246027-640-0.webp",
+   "url": "https://www.elike.com.ar/productos/cerradura-inteligente-elike/",
+   "precio": "269900",
+   "prof_mortaja": "5cm",
+   "perfil_mm": 50,
+   "uso": {
+    "protegida": true,
+    "expuesta": true,
+    "angosto": true,
+    "interior": false
+   },
+   "tipo_uso": "Protegida · Expuesta a la lluvia · Marco delgado — Casa, Oficina, Airbnb, Hoteles"
+  },
+  {
+   "sku": "LK0097",
+   "nombre": "Elike Florencia",
+   "que_es": "Para puertas de vidrio. Opcion vidrio-marco y vidrio-vidrio",
+   "mecanismo": "Semiautomatico",
+   "espesor": "12mm",
+   "ingreso": "PROTEGIDO",
+   "barral": "N/A",
+   "mortaja": "Magnetica",
+   "panel": "17x63/33",
+   "resistencia": "Polvo y Salpicaduras",
+   "facial": false,
+   "palma": false,
+   "huella": true,
+   "video": false,
+   "tecnologia": "WIFI",
+   "app": "Tuya",
+   "diferencia": "Contacto Magnetico - Puertas de Vidrio - Facil Instalar - Automatica",
+   "img": "http://acdn-us.mitiendanube.com/stores/007/098/438/products/florencia-367ef1c01b5bec089a17724738778807-640-0.webp",
+   "url": "https://www.elike.com.ar/productos/cerradura-inteligente-elike-florencia/",
+   "precio": "333900",
+   "prof_mortaja": "N/A",
+   "perfil_mm": null,
+   "uso": {
+    "protegida": true,
+    "expuesta": false,
+    "angosto": false,
+    "interior": false
+   },
+   "tipo_uso": "Protegida — Puerta Vidrio, Oficina"
+  },
+  {
+   "sku": "LK0114",
+   "nombre": "Elike Miami",
+   "que_es": "Modelo Picarte inteligente, para modernizar accesos internos.",
+   "mecanismo": "Semiautomatico",
+   "espesor": "35-60",
+   "ingreso": "PROTEGIDO",
+   "barral": "minimo 15cm",
+   "mortaja": "SingleBolt",
+   "panel": "16,5x2,8",
+   "resistencia": "Polvo y Salpicaduras",
+   "facial": false,
+   "palma": false,
+   "huella": true,
+   "video": false,
+   "tecnologia": "BLE",
+   "app": "Tuya",
+   "diferencia": "Accesible / Versatil/waterproof",
+   "img": "http://acdn-us.mitiendanube.com/stores/007/098/438/products/miami-4c588ba0d31820cb9e17724740001717-640-0.webp",
+   "url": "https://www.elike.com.ar/productos/cerradura-inteligente-bluetooth/",
+   "precio": "94900",
+   "prof_mortaja": "7cm",
+   "perfil_mm": 70,
+   "uso": {
+    "protegida": false,
+    "expuesta": false,
+    "angosto": false,
+    "interior": true
+   },
+   "tipo_uso": "Interior — Picaporte, Casa, Oficina"
+  },
+  {
+   "sku": "LK0143",
+   "nombre": "Elike Chicago",
+   "que_es": "Modelo Pomo inteligente, para modernizar accesos internos.",
+   "mecanismo": "Semiautomatico",
+   "espesor": "35-60",
+   "ingreso": "PROTEGIDO",
+   "barral": "minimo 15cm",
+   "mortaja": "SingleBolt",
+   "panel": "7,5x5,9",
+   "resistencia": "Polvo y Salpicaduras",
+   "facial": false,
+   "palma": false,
+   "huella": true,
+   "video": false,
+   "tecnologia": "BLE",
+   "app": "Tuya",
+   "diferencia": "Facil Instalacion / Acero Inox / seguridad en el interior de la casa",
+   "img": "http://acdn-us.mitiendanube.com/stores/007/098/438/products/chicago-faea1607cae6310d8a17724740198397-640-0.webp",
+   "url": "https://www.elike.com.ar/productos/cerradura-pomo-inteligente-elike/",
+   "precio": "99900",
+   "prof_mortaja": "7cm",
+   "perfil_mm": 70,
+   "uso": {
+    "protegida": false,
+    "expuesta": false,
+    "angosto": false,
+    "interior": true
+   },
+   "tipo_uso": "Interior — Picaporte, Casa, Oficina"
+  }
+ ],
+ "comparacion": {
+  "columnas": [
+   "Modelo",
+   "SKU",
+   "Tipo de uso",
+   "Apertura",
+   "Videollamada",
+   "Palma 3D",
+   "Facial 3D",
+   "Huella",
+   "Código",
+   "Tarjeta RFID",
+   "Tecnología",
+   "App",
+   "Acceso Remoto",
+   "Claves Temporales",
+   "Pantalla Interna",
+   "Tipo Mortaja",
+   "Prof. Mortaja",
+   "Panel (cm)",
+   "Espesor Puerta",
+   "Barral"
+  ],
+  "filas": [
+   {
+    "grupo": "AUTOMÁTICAS",
+    "Modelo": "Dublin",
+    "SKU": "LK0311",
+    "Apertura": "Automatico",
+    "Videollamada": "✓",
+    "Palma 3D": "✓",
+    "Facial 3D": "✓",
+    "Huella": "✓",
+    "Código": "✓",
+    "Tarjeta RFID": "✓",
+    "Tecnología": "WIFI",
+    "App": "Tuya",
+    "Acceso Remoto": "✓",
+    "Claves Temporales": "✓",
+    "Pantalla Interna": "✓",
+    "Tipo Mortaja": "6068",
+    "Prof. Mortaja": "9cm",
+    "Panel (cm)": "42x7",
+    "Espesor Puerta": "35-110",
+    "Barral": "minimo 15cm",
+    "Tipo de uso": "Protegida — Casa, Oficina, Airbnb",
+    "Resistencia": "Polvo y Salpicaduras"
+   },
+   {
+    "grupo": "AUTOMÁTICAS",
+    "Modelo": "Elike Sevilla",
+    "SKU": "LK0257",
+    "Apertura": "Automatico",
+    "Videollamada": "✓",
+    "Palma 3D": "✓",
+    "Facial 3D": "✓",
+    "Huella": "✓",
+    "Código": "✓",
+    "Tarjeta RFID": "✓",
+    "Tecnología": "WIFI",
+    "App": "Tuya",
+    "Acceso Remoto": "✓",
+    "Claves Temporales": "✓",
+    "Pantalla Interna": "✓",
+    "Tipo Mortaja": "6068",
+    "Prof. Mortaja": "9cm",
+    "Panel (cm)": "42x7,5",
+    "Espesor Puerta": "35-110",
+    "Barral": "minimo 15cm",
+    "Tipo de uso": "Protegida — Casa, Oficina, Airbnb",
+    "Resistencia": "Polvo y Salpicaduras"
+   },
+   {
+    "grupo": "AUTOMÁTICAS",
+    "Modelo": "Seul Negro",
+    "SKU": "Lk0276-B",
+    "Apertura": "Automatico",
+    "Videollamada": "✓",
+    "Palma 3D": "—",
+    "Facial 3D": "✓",
+    "Huella": "✓",
+    "Código": "✓",
+    "Tarjeta RFID": "✓",
+    "Tecnología": "WIFI",
+    "App": "Tuya",
+    "Acceso Remoto": "✓",
+    "Claves Temporales": "✓",
+    "Pantalla Interna": "✓",
+    "Tipo Mortaja": "6068",
+    "Prof. Mortaja": "9cm",
+    "Panel (cm)": "42x7",
+    "Espesor Puerta": "35-110",
+    "Barral": "minimo 15cm",
+    "Tipo de uso": "Protegida · Expuesta a la lluvia — Casa, Oficina, Airbnb",
+    "Resistencia": "Impermeable IP66"
+   },
+   {
+    "grupo": "AUTOMÁTICAS",
+    "Modelo": "Seul Plata",
+    "SKU": "Lk0276-S",
+    "Apertura": "Automatico",
+    "Videollamada": "✓",
+    "Palma 3D": "—",
+    "Facial 3D": "✓",
+    "Huella": "✓",
+    "Código": "✓",
+    "Tarjeta RFID": "✓",
+    "Tecnología": "WIFI",
+    "App": "Tuya",
+    "Acceso Remoto": "✓",
+    "Claves Temporales": "✓",
+    "Pantalla Interna": "✓",
+    "Tipo Mortaja": "6068",
+    "Prof. Mortaja": "9cm",
+    "Panel (cm)": "42x7",
+    "Espesor Puerta": "35-110",
+    "Barral": "minimo 15cm",
+    "Tipo de uso": "Protegida · Expuesta a la lluvia — Casa, Oficina, Airbnb",
+    "Resistencia": "Impermeable IP66"
+   },
+   {
+    "grupo": "AUTOMÁTICAS",
+    "Modelo": "Elike Roma",
+    "SKU": "LK0170",
+    "Apertura": "Automatico",
+    "Videollamada": "✓",
+    "Palma 3D": "—",
+    "Facial 3D": "✓",
+    "Huella": "✓",
+    "Código": "✓",
+    "Tarjeta RFID": "✓",
+    "Tecnología": "WIFI",
+    "App": "Tuya",
+    "Acceso Remoto": "✓",
+    "Claves Temporales": "✓",
+    "Pantalla Interna": "✓",
+    "Tipo Mortaja": "6068",
+    "Prof. Mortaja": "9cm",
+    "Panel (cm)": "44x7,5",
+    "Espesor Puerta": "35-110",
+    "Barral": "minimo 15cm",
+    "Tipo de uso": "Protegida — Casa, Oficina, Airbnb",
+    "Resistencia": "Polvo y Salpicaduras"
+   },
+   {
+    "grupo": "AUTOMÁTICAS",
+    "Modelo": "Elike Monaco",
+    "SKU": "LK0208",
+    "Apertura": "Automatico",
+    "Videollamada": "✓",
+    "Palma 3D": "—",
+    "Facial 3D": "✓",
+    "Huella": "✓",
+    "Código": "✓",
+    "Tarjeta RFID": "✓",
+    "Tecnología": "WIFI",
+    "App": "Tuya",
+    "Acceso Remoto": "✓",
+    "Claves Temporales": "✓",
+    "Pantalla Interna": "✓",
+    "Tipo Mortaja": "6068",
+    "Prof. Mortaja": "9cm",
+    "Panel (cm)": "44x7,5",
+    "Espesor Puerta": "35-110",
+    "Barral": "minimo 15cm",
+    "Tipo de uso": "Protegida — Casa, Oficina, Airbnb",
+    "Resistencia": "Polvo y Salpicaduras"
+   },
+   {
+    "grupo": "AUTOMÁTICAS",
+    "Modelo": "Elike Lisboa",
+    "SKU": "Lk0196",
+    "Apertura": "Automatico",
+    "Videollamada": "✓",
+    "Palma 3D": "—",
+    "Facial 3D": "✓",
+    "Huella": "✓",
+    "Código": "✓",
+    "Tarjeta RFID": "✓",
+    "Tecnología": "WIFI",
+    "App": "Tuya",
+    "Acceso Remoto": "✓",
+    "Claves Temporales": "✓",
+    "Pantalla Interna": "✓",
+    "Tipo Mortaja": "6068",
+    "Prof. Mortaja": "9cm",
+    "Panel (cm)": "43x7,7",
+    "Espesor Puerta": "35-110",
+    "Barral": "minimo 15cm",
+    "Tipo de uso": "Protegida — Casa, Oficina, Airbnb",
+    "Resistencia": "Polvo y Salpicaduras"
+   },
+   {
+    "grupo": "AUTOMÁTICAS",
+    "Modelo": "Berlin",
+    "SKU": "LK0263",
+    "Apertura": "Automatico",
+    "Videollamada": "✓",
+    "Palma 3D": "—",
+    "Facial 3D": "✓",
+    "Huella": "✓",
+    "Código": "✓",
+    "Tarjeta RFID": "✓",
+    "Tecnología": "WIFI",
+    "App": "Tuya",
+    "Acceso Remoto": "✓",
+    "Claves Temporales": "✓",
+    "Pantalla Interna": "✓",
+    "Tipo Mortaja": "6068",
+    "Prof. Mortaja": "9cm",
+    "Panel (cm)": "42x7",
+    "Espesor Puerta": "35-110",
+    "Barral": "minimo 15cm",
+    "Tipo de uso": "Protegida — Casa, Oficina, Airbnb",
+    "Resistencia": "Polvo y Salpicaduras"
+   },
+   {
+    "grupo": "AUTOMÁTICAS",
+    "Modelo": "Elike Tokio Vip",
+    "SKU": "L0135",
+    "Apertura": "Automatico",
+    "Videollamada": "✓",
+    "Palma 3D": "—",
+    "Facial 3D": "✓",
+    "Huella": "✓",
+    "Código": "✓",
+    "Tarjeta RFID": "✓",
+    "Tecnología": "WIFI",
+    "App": "Tuya",
+    "Acceso Remoto": "✓",
+    "Claves Temporales": "✓",
+    "Pantalla Interna": "✓",
+    "Tipo Mortaja": "6068",
+    "Prof. Mortaja": "9cm",
+    "Panel (cm)": "41,5 X7,8",
+    "Espesor Puerta": "35-110",
+    "Barral": "minimo 15cm",
+    "Tipo de uso": "Protegida — Casa, Oficina, Airbnb",
+    "Resistencia": "Polvo y Salpicaduras"
+   },
+   {
+    "grupo": "AUTOMÁTICAS",
+    "Modelo": "Elike Dubai Extreme",
+    "SKU": "LK0109",
+    "Apertura": "Automatico",
+    "Videollamada": "✓",
+    "Palma 3D": "—",
+    "Facial 3D": "✓",
+    "Huella": "✓",
+    "Código": "✓",
+    "Tarjeta RFID": "✓",
+    "Tecnología": "WIFI",
+    "App": "Tuya",
+    "Acceso Remoto": "✓",
+    "Claves Temporales": "✓",
+    "Pantalla Interna": "✓",
+    "Tipo Mortaja": "6068",
+    "Prof. Mortaja": "9cm",
+    "Panel (cm)": "42x7",
+    "Espesor Puerta": "35-110",
+    "Barral": "minimo 15cm",
+    "Tipo de uso": "Protegida — Casa, Oficina, Airbnb",
+    "Resistencia": "Polvo y Salpicaduras"
+   },
+   {
+    "grupo": "AUTOMÁTICAS",
+    "Modelo": "Elike Londres Full",
+    "SKU": "LK0124",
+    "Apertura": "Automatico",
+    "Videollamada": "✓",
+    "Palma 3D": "—",
+    "Facial 3D": "✓",
+    "Huella": "✓",
+    "Código": "✓",
+    "Tarjeta RFID": "✓",
+    "Tecnología": "WIFI",
+    "App": "Tuya",
+    "Acceso Remoto": "✓",
+    "Claves Temporales": "✓",
+    "Pantalla Interna": "✓",
+    "Tipo Mortaja": "6068",
+    "Prof. Mortaja": "9cm",
+    "Panel (cm)": "45x7.8",
+    "Espesor Puerta": "35-110",
+    "Barral": "minimo 15cm",
+    "Tipo de uso": "Protegida — Casa, Oficina, Airbnb",
+    "Resistencia": "Polvo y Salpicaduras"
+   },
+   {
+    "grupo": "AUTOMÁTICAS",
+    "Modelo": "Elike Venecia",
+    "SKU": "LK0216",
+    "Apertura": "Automatico",
+    "Videollamada": "✓",
+    "Palma 3D": "—",
+    "Facial 3D": "✓",
+    "Huella": "✓",
+    "Código": "✓",
+    "Tarjeta RFID": "✓",
+    "Tecnología": "WIFI",
+    "App": "Tuya",
+    "Acceso Remoto": "✓",
+    "Claves Temporales": "✓",
+    "Pantalla Interna": "—",
+    "Tipo Mortaja": "3585",
+    "Prof. Mortaja": "5cm",
+    "Panel (cm)": "32x3,8",
+    "Espesor Puerta": "35-60",
+    "Barral": "minimo 10cm",
+    "Tipo de uso": "Protegida · Expuesta a la lluvia · Marco delgado — Casa, Oficina, Airbnb",
+    "Resistencia": "Impermeable IP66"
+   },
+   {
+    "grupo": "AUTOMÁTICAS",
+    "Modelo": "Elike Niza",
+    "SKU": "LK0173",
+    "Apertura": "Automatico",
+    "Videollamada": "—",
+    "Palma 3D": "—",
+    "Facial 3D": "—",
+    "Huella": "✓",
+    "Código": "✓",
+    "Tarjeta RFID": "✓",
+    "Tecnología": "WIFI",
+    "App": "Tuya",
+    "Acceso Remoto": "✓",
+    "Claves Temporales": "✓",
+    "Pantalla Interna": "—",
+    "Tipo Mortaja": "5050",
+    "Prof. Mortaja": "7cm",
+    "Panel (cm)": "26,5x5",
+    "Espesor Puerta": "35-110",
+    "Barral": "minimo 15cm",
+    "Tipo de uso": "Protegida — Casa, Oficina, Airbnb",
+    "Resistencia": "Polvo y Salpicaduras"
+   },
+   {
+    "grupo": "AUTOMÁTICAS",
+    "Modelo": "Elike Paris",
+    "SKU": "LK0117",
+    "Apertura": "Automatico",
+    "Videollamada": "—",
+    "Palma 3D": "—",
+    "Facial 3D": "—",
+    "Huella": "✓",
+    "Código": "✓",
+    "Tarjeta RFID": "✓",
+    "Tecnología": "WIFI",
+    "App": "Tuya",
+    "Acceso Remoto": "—",
+    "Claves Temporales": "✓",
+    "Pantalla Interna": "—",
+    "Tipo Mortaja": "Magnetica",
+    "Prof. Mortaja": "N/A",
+    "Panel (cm)": "16,8x6,8",
+    "Espesor Puerta": "35-60",
+    "Barral": "N/A",
+    "Tipo de uso": "Expuesta a la lluvia — Casa, Oficina, Airbnb",
+    "Resistencia": "Impermeable IP66"
+   },
+   {
+    "grupo": "SEMIAUTOMÁTICAS",
+    "Modelo": "Elike Glasgow",
+    "SKU": "LK0192",
+    "Apertura": "Semiautomatico",
+    "Videollamada": "—",
+    "Palma 3D": "—",
+    "Facial 3D": "—",
+    "Huella": "✓",
+    "Código": "✓",
+    "Tarjeta RFID": "✓",
+    "Tecnología": "WIFI",
+    "App": "Tuya",
+    "Acceso Remoto": "✓",
+    "Claves Temporales": "✓",
+    "Pantalla Interna": "—",
+    "Tipo Mortaja": "5050",
+    "Prof. Mortaja": "7cm",
+    "Panel (cm)": "28x6,5",
+    "Espesor Puerta": "35-110",
+    "Barral": "minimo 15cm",
+    "Tipo de uso": "Protegida · Expuesta a la lluvia — Casa, Oficina, Airbnb, Hoteles",
+    "Resistencia": "Impermeable IP66"
+   },
+   {
+    "grupo": "SEMIAUTOMÁTICAS",
+    "Modelo": "Elike Boston",
+    "SKU": "LK0162-WF",
+    "Apertura": "Semiautomatico",
+    "Videollamada": "—",
+    "Palma 3D": "—",
+    "Facial 3D": "—",
+    "Huella": "✓",
+    "Código": "✓",
+    "Tarjeta RFID": "✓",
+    "Tecnología": "WIFI",
+    "App": "Tuya",
+    "Acceso Remoto": "✓",
+    "Claves Temporales": "✓",
+    "Pantalla Interna": "—",
+    "Tipo Mortaja": "5050",
+    "Prof. Mortaja": "7cm",
+    "Panel (cm)": "26,8x6,1",
+    "Espesor Puerta": "35-110",
+    "Barral": "minimo 15cm",
+    "Tipo de uso": "Protegida — Casa, Oficina, Airbnb, Hoteles",
+    "Resistencia": "Polvo y Salpicaduras"
+   },
+   {
+    "grupo": "SEMIAUTOMÁTICAS",
+    "Modelo": "Elike Boston",
+    "SKU": "LK0162-BT",
+    "Apertura": "Semiautomatico",
+    "Videollamada": "—",
+    "Palma 3D": "—",
+    "Facial 3D": "—",
+    "Huella": "✓",
+    "Código": "✓",
+    "Tarjeta RFID": "✓",
+    "Tecnología": "BLE",
+    "App": "TTLOCK",
+    "Acceso Remoto": "✓",
+    "Claves Temporales": "✓",
+    "Pantalla Interna": "—",
+    "Tipo Mortaja": "5050",
+    "Prof. Mortaja": "7cm",
+    "Panel (cm)": "26,8x6,1",
+    "Espesor Puerta": "35-110",
+    "Barral": "minimo 15cm",
+    "Tipo de uso": "Protegida — Casa, Oficina, Airbnb, Hoteles",
+    "Resistencia": "Polvo y Salpicaduras"
+   },
+   {
+    "grupo": "SEMIAUTOMÁTICAS",
+    "Modelo": "Elike Budapest",
+    "SKU": "LK0142-WF",
+    "Apertura": "Semiautomatico",
+    "Videollamada": "—",
+    "Palma 3D": "—",
+    "Facial 3D": "—",
+    "Huella": "✓",
+    "Código": "✓",
+    "Tarjeta RFID": "✓",
+    "Tecnología": "WIFI",
+    "App": "Tuya",
+    "Acceso Remoto": "✓",
+    "Claves Temporales": "✓",
+    "Pantalla Interna": "—",
+    "Tipo Mortaja": "6068",
+    "Prof. Mortaja": "9cm",
+    "Panel (cm)": "38x7",
+    "Espesor Puerta": "35-60",
+    "Barral": "minimo 15cm",
+    "Tipo de uso": "Protegida — Casa, Oficina, Airbnb, Interno",
+    "Resistencia": "Polvo y Salpicaduras"
+   },
+   {
+    "grupo": "SEMIAUTOMÁTICAS",
+    "Modelo": "Elike Budapest",
+    "SKU": "LK0142-BT",
+    "Apertura": "Semiautomatico",
+    "Videollamada": "—",
+    "Palma 3D": "—",
+    "Facial 3D": "—",
+    "Huella": "✓",
+    "Código": "✓",
+    "Tarjeta RFID": "✓",
+    "Tecnología": "BLE",
+    "App": "TTLOCK",
+    "Acceso Remoto": "✓",
+    "Claves Temporales": "✓",
+    "Pantalla Interna": "—",
+    "Tipo Mortaja": "6068",
+    "Prof. Mortaja": "9cm",
+    "Panel (cm)": "38x7",
+    "Espesor Puerta": "35-60",
+    "Barral": "minimo 15cm",
+    "Tipo de uso": "Protegida — Casa, Oficina, Airbnb, Interno",
+    "Resistencia": "Polvo y Salpicaduras"
+   },
+   {
+    "grupo": "SEMIAUTOMÁTICAS",
+    "Modelo": "Elike Oslo",
+    "SKU": "LK0113",
+    "Apertura": "Semiautomatico",
+    "Videollamada": "—",
+    "Palma 3D": "—",
+    "Facial 3D": "—",
+    "Huella": "✓",
+    "Código": "✓",
+    "Tarjeta RFID": "✓",
+    "Tecnología": "WIFI",
+    "App": "Tuya",
+    "Acceso Remoto": "✓",
+    "Claves Temporales": "✓",
+    "Pantalla Interna": "—",
+    "Tipo Mortaja": "3585",
+    "Prof. Mortaja": "5cm",
+    "Panel (cm)": "35x3,9",
+    "Espesor Puerta": "35-60",
+    "Barral": "minimo 10cm",
+    "Tipo de uso": "Protegida · Expuesta a la lluvia · Marco delgado — Casa, Oficina, Airbnb, Hoteles",
+    "Resistencia": "Impermeable IP66"
+   },
+   {
+    "grupo": "SEMIAUTOMÁTICAS",
+    "Modelo": "Elike Oslo corrediza",
+    "SKU": "LK0113-H",
+    "Apertura": "Semiautomatico",
+    "Videollamada": "—",
+    "Palma 3D": "—",
+    "Facial 3D": "—",
+    "Huella": "✓",
+    "Código": "✓",
+    "Tarjeta RFID": "✓",
+    "Tecnología": "WIFI",
+    "App": "Tuya",
+    "Acceso Remoto": "✓",
+    "Claves Temporales": "✓",
+    "Pantalla Interna": "—",
+    "Tipo Mortaja": "3585",
+    "Prof. Mortaja": "5cm",
+    "Panel (cm)": "35x3,9",
+    "Espesor Puerta": "35-60",
+    "Barral": "minimo 10cm",
+    "Tipo de uso": "Protegida · Expuesta a la lluvia · Marco delgado — Casa, Oficina, Airbnb, Hoteles",
+    "Resistencia": "Impermeable IP66"
+   },
+   {
+    "grupo": "SEMIAUTOMÁTICAS",
+    "Modelo": "Elike Florencia",
+    "SKU": "LK0097",
+    "Apertura": "Semiautomatico",
+    "Videollamada": "—",
+    "Palma 3D": "—",
+    "Facial 3D": "—",
+    "Huella": "✓",
+    "Código": "✓",
+    "Tarjeta RFID": "✓",
+    "Tecnología": "WIFI",
+    "App": "Tuya",
+    "Acceso Remoto": "✓",
+    "Claves Temporales": "✓",
+    "Pantalla Interna": "—",
+    "Tipo Mortaja": "Magnetica",
+    "Prof. Mortaja": "N/A",
+    "Panel (cm)": "17x63/33",
+    "Espesor Puerta": "12mm",
+    "Barral": "N/A",
+    "Tipo de uso": "Protegida — Puerta Vidrio, Oficina",
+    "Resistencia": "Polvo y Salpicaduras"
+   },
+   {
+    "grupo": "SEMIAUTOMÁTICAS",
+    "Modelo": "Elike Miami",
+    "SKU": "LK0114",
+    "Apertura": "Semiautomatico",
+    "Videollamada": "—",
+    "Palma 3D": "—",
+    "Facial 3D": "—",
+    "Huella": "✓",
+    "Código": "✓",
+    "Tarjeta RFID": "—",
+    "Tecnología": "BLE",
+    "App": "Tuya",
+    "Acceso Remoto": "—",
+    "Claves Temporales": "✓",
+    "Pantalla Interna": "—",
+    "Tipo Mortaja": "SingleBolt",
+    "Prof. Mortaja": "7cm",
+    "Panel (cm)": "16,5x2,8",
+    "Espesor Puerta": "35-60",
+    "Barral": "minimo 15cm",
+    "Tipo de uso": "Interior — Picaporte, Casa, Oficina",
+    "Resistencia": "Polvo y Salpicaduras"
+   },
+   {
+    "grupo": "SEMIAUTOMÁTICAS",
+    "Modelo": "Elike Chicago",
+    "SKU": "LK0143",
+    "Apertura": "Semiautomatico",
+    "Videollamada": "—",
+    "Palma 3D": "—",
+    "Facial 3D": "—",
+    "Huella": "✓",
+    "Código": "—",
+    "Tarjeta RFID": "—",
+    "Tecnología": "BLE",
+    "App": "Tuya",
+    "Acceso Remoto": "—",
+    "Claves Temporales": "✓",
+    "Pantalla Interna": "—",
+    "Tipo Mortaja": "SingleBolt",
+    "Prof. Mortaja": "7cm",
+    "Panel (cm)": "7,5x5,9",
+    "Espesor Puerta": "35-60",
+    "Barral": "minimo 15cm",
+    "Tipo de uso": "Interior — Picaporte, Casa, Oficina",
+    "Resistencia": "Polvo y Salpicaduras"
+   }
+  ]
+ },
+ "zonas": [
+  {
+   "zona": "CABA",
+   "precio": 135000,
+   "lista": 135000,
+   "transferencia": 121500,
+   "directo": 95000,
+   "producto": 322808759,
+   "url": "/productos/servicio-de-instalacion-de-cerradura-inteligente-elike-gba/",
+   "localidades": [
+    "Ciudad Autónoma de Buenos Aires"
+   ]
+  },
+  {
+   "zona": "GBA 1",
+   "precio": 135000,
+   "lista": 135000,
+   "transferencia": 121500,
+   "directo": 95000,
+   "producto": 322808759,
+   "url": "/productos/servicio-de-instalacion-de-cerradura-inteligente-elike-gba/"
+  },
+  {
+   "zona": "GBA 2",
+   "precio": 150000,
+   "lista": 150000,
+   "transferencia": 135000,
+   "directo": 105000,
+   "producto": 347051604,
+   "url": "/productos/gba-zona-2-servicio-de-instalacion-de-cerradura-inteligente-elike/"
+  }
+ ],
+ "whatsapp": "5491131291243",
+ "cp": {
+  "1515": {
+   "p": "Malvinas Argentinas",
+   "l": "Grand Bourg",
+   "a": -34.50242,
+   "o": -58.71435,
+   "g": 2
+  },
+  "1602": {
+   "p": "Vicente López",
+   "l": null,
+   "a": -34.53526,
+   "o": -58.50414,
+   "g": 1
+  },
+  "1603": {
+   "p": "Vicente López",
+   "l": "Villa Martelli",
+   "a": -34.5513,
+   "o": -58.50663,
+   "g": 1
+  },
+  "1604": {
+   "p": "Vicente López",
+   "l": "Florida Oeste",
+   "a": -34.5394,
+   "o": -58.51401,
+   "g": 1
+  },
+  "1605": {
+   "p": "Vicente López",
+   "l": null,
+   "a": -34.529,
+   "o": -58.52989,
+   "g": 1
+  },
+  "1607": {
+   "p": "San Isidro / Vicente López",
+   "l": null,
+   "a": -34.52268,
+   "o": -58.54641,
+   "g": 1
+  },
+  "1609": {
+   "p": "San Isidro",
+   "l": "Boulogne Sur Mer",
+   "a": -34.50948,
+   "o": -58.56691,
+   "g": 1
+  },
+  "1610": {
+   "p": "Tigre",
+   "l": "Ricardo Rojas",
+   "a": -34.45688,
+   "o": -58.68056,
+   "g": 1
+  },
+  "1611": {
+   "p": "Tigre",
+   "l": null,
+   "a": -34.49442,
+   "o": -58.62114,
+   "g": 1
+  },
+  "1612": {
+   "p": "Tigre",
+   "l": "Don Torcuato",
+   "a": -34.51182,
+   "o": -58.60991,
+   "g": 1
+  },
+  "1613": {
+   "p": "Malvinas Argentinas",
+   "l": null,
+   "a": -34.49153,
+   "o": -58.69172,
+   "g": 2
+  },
+  "1614": {
+   "p": "Malvinas Argentinas",
+   "l": "Villa de Mayo",
+   "a": -34.50881,
+   "o": -58.67322,
+   "g": 2
+  },
+  "1615": {
+   "p": "Malvinas Argentinas",
+   "l": "Grand Bourg",
+   "a": -34.48901,
+   "o": -58.72639,
+   "g": 2
+  },
+  "1616": {
+   "p": "Malvinas Argentinas",
+   "l": "Grand Bourg",
+   "a": -34.48499,
+   "o": -58.71578,
+   "g": 2
+  },
+  "1617": {
+   "p": "Tigre",
+   "l": null,
+   "a": -34.45925,
+   "o": -58.64775,
+   "g": 1
+  },
+  "1618": {
+   "p": "Tigre",
+   "l": "El Talar",
+   "a": -34.47336,
+   "o": -58.66097,
+   "g": 1
+  },
+  "1619": {
+   "p": "Escobar",
+   "l": "Garín",
+   "a": -34.42303,
+   "o": -58.73946,
+   "g": 1
+  },
+  "1620": {
+   "p": "Escobar",
+   "l": "Maquinista Savio",
+   "a": -34.40783,
+   "o": -58.7715,
+   "g": 1
+  },
+  "1621": {
+   "p": "Tigre",
+   "l": "Benavídez",
+   "a": -34.41157,
+   "o": -58.68993,
+   "g": 1
+  },
+  "1623": {
+   "p": "Berisso / Escobar / Tigre",
+   "l": null,
+   "a": -34.55386,
+   "o": -58.4029,
+   "g": 0
+  },
+  "1624": {
+   "p": "Tigre",
+   "l": "Rincón de Milberg",
+   "a": -34.40306,
+   "o": -58.63757,
+   "g": 1
+  },
+  "1625": {
+   "p": "Escobar",
+   "l": null,
+   "a": -34.35255,
+   "o": -58.77782,
+   "g": 1
+  },
+  "1627": {
+   "p": "Escobar / Pilar",
+   "l": null,
+   "a": -34.37841,
+   "o": -58.84863,
+   "g": 1
+  },
+  "1628": {
+   "p": "Escobar",
+   "l": "Loma Verde",
+   "a": -34.32944,
+   "o": -58.83853,
+   "g": 1
+  },
+  "1629": {
+   "p": "Pilar",
+   "l": null,
+   "a": -34.44238,
+   "o": -58.84226,
+   "g": 1
+  },
+  "1630": {
+   "p": "Pilar",
+   "l": "Pilar",
+   "a": -34.44904,
+   "o": -58.89748,
+   "g": 1
+  },
+  "1631": {
+   "p": "Pilar",
+   "l": "Villa Rosa",
+   "a": -34.41529,
+   "o": -58.86955,
+   "g": 1
+  },
+  "1633": {
+   "p": "Pilar",
+   "l": null,
+   "a": -34.46825,
+   "o": -58.92751,
+   "g": 1
+  },
+  "1635": {
+   "p": "Pilar",
+   "l": "Presidente Derqui",
+   "a": -34.49227,
+   "o": -58.83902,
+   "g": 1
+  },
+  "1636": {
+   "p": "Vicente López",
+   "l": null,
+   "a": -34.50401,
+   "o": -58.485,
+   "g": 1
+  },
+  "1637": {
+   "p": "Vicente López",
+   "l": "La Lucila",
+   "a": -34.49924,
+   "o": -58.48347,
+   "g": 1
+  },
+  "1638": {
+   "p": "Vicente López",
+   "l": "Vicente López",
+   "a": -34.52574,
+   "o": -58.47415,
+   "g": 1
+  },
+  "1639": {
+   "p": "Pilar",
+   "l": "San Francisco",
+   "a": -34.47658,
+   "o": -58.92295,
+   "g": 1
+  },
+  "1640": {
+   "p": "San Isidro",
+   "l": "Martínez",
+   "a": -34.48901,
+   "o": -58.49938,
+   "g": 1
+  },
+  "1641": {
+   "p": "San Isidro",
+   "l": "Acassuso",
+   "a": -34.47727,
+   "o": -58.49983,
+   "g": 1
+  },
+  "1642": {
+   "p": "San Isidro",
+   "l": null,
+   "a": -34.47406,
+   "o": -58.50699,
+   "g": 1
+  },
+  "1643": {
+   "p": "San Isidro",
+   "l": "Béccar",
+   "a": -34.4602,
+   "o": -58.53136,
+   "g": 1
+  },
+  "1644": {
+   "p": "San Fernando",
+   "l": "Victoria",
+   "a": -34.45305,
+   "o": -58.54219,
+   "g": 1
+  },
+  "1645": {
+   "p": "San Fernando",
+   "l": "Virreyes",
+   "a": -34.45215,
+   "o": -58.55748,
+   "g": 1
+  },
+  "1646": {
+   "p": "San Fernando",
+   "l": null,
+   "a": -34.44871,
+   "o": -58.55649,
+   "g": 1
+  },
+  "1648": {
+   "p": "Tigre",
+   "l": null,
+   "a": -34.43713,
+   "o": -58.61848,
+   "g": 1
+  },
+  "1649": {
+   "p": "Tigre",
+   "l": "Tigre",
+   "a": -34.41333,
+   "o": -58.58736,
+   "g": 1
+  },
+  "1650": {
+   "p": "General San Martín",
+   "l": null,
+   "a": -34.56453,
+   "o": -58.55555,
+   "g": 1
+  },
+  "1651": {
+   "p": "General San Martín",
+   "l": "Villa San Andrés",
+   "a": -34.56507,
+   "o": -58.54187,
+   "g": 1
+  },
+  "1652": {
+   "p": "Vicente López",
+   "l": "Villa Adelina",
+   "a": -34.52714,
+   "o": -58.54754,
+   "g": 1
+  },
+  "1653": {
+   "p": "General San Martín",
+   "l": "Villa Ballester",
+   "a": -34.54808,
+   "o": -58.55708,
+   "g": 1
+  },
+  "1655": {
+   "p": "General San Martín",
+   "l": "Villa José León Suárez",
+   "a": -34.531,
+   "o": -58.57631,
+   "g": 1
+  },
+  "1657": {
+   "p": "General San Martín / Tres de Febrero",
+   "l": null,
+   "a": -34.5654,
+   "o": -58.60681,
+   "g": 1
+  },
+  "1659": {
+   "p": "San Miguel",
+   "l": "Campo de Mayo",
+   "a": -34.55506,
+   "o": -58.65221,
+   "g": 1
+  },
+  "1660": {
+   "p": "Malvinas Argentinas",
+   "l": "Villa de Mayo",
+   "a": -34.51588,
+   "o": -58.67388,
+   "g": 2
+  },
+  "1661": {
+   "p": "San Miguel",
+   "l": "Bella Vista",
+   "a": -34.56827,
+   "o": -58.68206,
+   "g": 1
+  },
+  "1662": {
+   "p": "San Miguel",
+   "l": "Santa María",
+   "a": -34.582,
+   "o": -58.73212,
+   "g": 1
+  },
+  "1663": {
+   "p": "San Miguel",
+   "l": null,
+   "a": -34.54781,
+   "o": -58.707,
+   "g": 1
+  },
+  "1664": {
+   "p": "Moreno",
+   "l": "Trujui",
+   "a": -34.59074,
+   "o": -58.75563,
+   "g": 1
+  },
+  "1665": {
+   "p": "José C. Paz",
+   "l": "José C. Paz",
+   "a": -34.52175,
+   "o": -58.75537,
+   "g": 2
+  },
+  "1667": {
+   "p": "José C. Paz / Malvinas Argentinas / Pilar",
+   "l": null,
+   "a": -34.4745,
+   "o": -58.76547,
+   "g": 0
+  },
+  "1669": {
+   "p": "José C. Paz / Pilar",
+   "l": null,
+   "a": -34.45826,
+   "o": -58.81469,
+   "g": 0
+  },
+  "1670": {
+   "p": "Tigre",
+   "l": "",
+   "a": -34.40235,
+   "o": -58.66076,
+   "g": 1
+  },
+  "1672": {
+   "p": "General San Martín",
+   "l": "Villa Lynch",
+   "a": -34.59214,
+   "o": -58.52406,
+   "g": 1
+  },
+  "1674": {
+   "p": "Tres de Febrero",
+   "l": null,
+   "a": -34.60428,
+   "o": -58.52927,
+   "g": 1
+  },
+  "1675": {
+   "p": "La Matanza",
+   "l": "Isidro Casanova",
+   "a": -34.71807,
+   "o": -58.58809,
+   "g": 1
+  },
+  "1676": {
+   "p": "Tres de Febrero",
+   "l": "Santos Lugares",
+   "a": -34.60301,
+   "o": -58.54082,
+   "g": 1
+  },
+  "1678": {
+   "p": "Tres de Febrero",
+   "l": null,
+   "a": -34.57415,
+   "o": -58.59928,
+   "g": 1
+  },
+  "1682": {
+   "p": "Tres de Febrero",
+   "l": null,
+   "a": -34.5853,
+   "o": -58.58526,
+   "g": 1
+  },
+  "1683": {
+   "p": "Tres de Febrero",
+   "l": "Churruca",
+   "a": -34.55452,
+   "o": -58.62978,
+   "g": 1
+  },
+  "1684": {
+   "p": "Morón / Tres de Febrero",
+   "l": null,
+   "a": -34.60646,
+   "o": -58.59374,
+   "g": 1
+  },
+  "1685": {
+   "p": "Morón",
+   "l": "El Palomar",
+   "a": -34.60634,
+   "o": -58.59499,
+   "g": 1
+  },
+  "1686": {
+   "p": "Hurlingham",
+   "l": null,
+   "a": -34.5965,
+   "o": -58.64489,
+   "g": 1
+  },
+  "1687": {
+   "p": "Tres de Febrero",
+   "l": "Pablo Podestá",
+   "a": -34.58433,
+   "o": -58.61133,
+   "g": 1
+  },
+  "1688": {
+   "p": "Hurlingham",
+   "l": "Villa Tesei",
+   "a": -34.62413,
+   "o": -58.63635,
+   "g": 1
+  },
+  "1689": {
+   "p": "Tres de Febrero",
+   "l": "Remedios de Escalada de San Martín",
+   "a": -34.5688,
+   "o": -58.62056,
+   "g": 1
+  },
+  "1698": {
+   "p": "Esteban Echeverría",
+   "l": "Monte Grande",
+   "a": -34.83201,
+   "o": -58.45604,
+   "g": 2
+  },
+  "1702": {
+   "p": "Tres de Febrero",
+   "l": null,
+   "a": -34.62754,
+   "o": -58.53764,
+   "g": 1
+  },
+  "1704": {
+   "p": "La Matanza",
+   "l": "Ramos Mejía",
+   "a": -34.6455,
+   "o": -58.55967,
+   "g": 1
+  },
+  "1706": {
+   "p": "Morón",
+   "l": "Haedo",
+   "a": -34.64361,
+   "o": -58.59452,
+   "g": 1
+  },
+  "1708": {
+   "p": "Morón",
+   "l": null,
+   "a": -34.64041,
+   "o": -58.59614,
+   "g": 1
+  },
+  "1712": {
+   "p": "Morón",
+   "l": "Castelar",
+   "a": -34.65182,
+   "o": -58.64605,
+   "g": 1
+  },
+  "1713": {
+   "p": "Ituzaingó",
+   "l": "Villa Gobernador Udadondo",
+   "a": -34.61835,
+   "o": -58.69672,
+   "g": 2
+  },
+  "1714": {
+   "p": "Ituzaingó",
+   "l": null,
+   "a": -34.64424,
+   "o": -58.67797,
+   "g": 2
+  },
+  "1715": {
+   "p": "Ituzaingó",
+   "l": "Villa Udaondo",
+   "a": -34.62607,
+   "o": -58.69449,
+   "g": 2
+  },
+  "1716": {
+   "p": "Merlo",
+   "l": "Libertad",
+   "a": -34.69864,
+   "o": -58.69023,
+   "g": 1
+  },
+  "1718": {
+   "p": "Merlo",
+   "l": "San Antonio de Padua",
+   "a": -34.66267,
+   "o": -58.69813,
+   "g": 1
+  },
+  "1720": {
+   "p": "Tres de Febrero",
+   "l": "Ciudadela",
+   "a": -34.62689,
+   "o": -58.56306,
+   "g": 1
+  },
+  "1721": {
+   "p": "Merlo",
+   "l": "Parque San Martín",
+   "a": -34.6898,
+   "o": -58.75426,
+   "g": 1
+  },
+  "1722": {
+   "p": "Merlo",
+   "l": "Merlo",
+   "a": -34.66697,
+   "o": -58.72795,
+   "g": 1
+  },
+  "1723": {
+   "p": "Merlo",
+   "l": "Mariano Acosta",
+   "a": -34.72292,
+   "o": -58.79541,
+   "g": 2
+  },
+  "1724": {
+   "p": "Merlo",
+   "l": "Mariano Acosta",
+   "a": -34.69209,
+   "o": -58.84019,
+   "g": 2
+  },
+  "1727": {
+   "p": "Marcos Paz",
+   "l": null,
+   "a": -34.8453,
+   "o": -58.77094,
+   "g": 2
+  },
+  "1731": {
+   "p": "General Las Heras",
+   "l": "Villars",
+   "a": -34.8271,
+   "o": -58.94171,
+   "g": 2
+  },
+  "1733": {
+   "p": "General Las Heras",
+   "l": "Plomer",
+   "a": -34.79457,
+   "o": -59.03116,
+   "g": 2
+  },
+  "1736": {
+   "p": "Moreno",
+   "l": "Trujui",
+   "a": -34.58329,
+   "o": -58.75119,
+   "g": 1
+  },
+  "1737": {
+   "p": "General Las Heras",
+   "l": "La Choza",
+   "a": -34.78285,
+   "o": -59.10965,
+   "g": 2
+  },
+  "1739": {
+   "p": "General Las Heras",
+   "l": "General Hornos",
+   "a": -34.89232,
+   "o": -58.91847,
+   "g": 2
+  },
+  "1741": {
+   "p": "General Las Heras",
+   "l": "General Las Heras",
+   "a": -34.92691,
+   "o": -58.94671,
+   "g": 2
+  },
+  "1742": {
+   "p": "Moreno",
+   "l": "Paso del Rey",
+   "a": -34.65313,
+   "o": -58.76124,
+   "g": 2
+  },
+  "1743": {
+   "p": "Moreno",
+   "l": "Cuartel V",
+   "a": -34.54791,
+   "o": -58.8125,
+   "g": 2
+  },
+  "1744": {
+   "p": "Moreno",
+   "l": null,
+   "a": -34.61158,
+   "o": -58.8085,
+   "g": 2
+  },
+  "1746": {
+   "p": "Moreno",
+   "l": "Francisco Álvarez",
+   "a": -34.63319,
+   "o": -58.85547,
+   "g": 2
+  },
+  "1748": {
+   "p": "General Rodríguez",
+   "l": null,
+   "a": -34.60977,
+   "o": -58.93844,
+   "g": 2
+  },
+  "1751": {
+   "p": "La Matanza",
+   "l": "San Justo",
+   "a": -34.70009,
+   "o": -58.5515,
+   "g": 1
+  },
+  "1752": {
+   "p": "La Matanza",
+   "l": "Lomas del Mirador",
+   "a": -34.66528,
+   "o": -58.53177,
+   "g": 1
+  },
+  "1753": {
+   "p": "La Matanza",
+   "l": "Villa Luzuriaga",
+   "a": -34.6658,
+   "o": -58.58933,
+   "g": 1
+  },
+  "1754": {
+   "p": "La Matanza",
+   "l": null,
+   "a": -34.70786,
+   "o": -58.56189,
+   "g": 0
+  },
+  "1755": {
+   "p": "La Matanza",
+   "l": "Rafael Castillo",
+   "a": -34.7091,
+   "o": -58.62563,
+   "g": 2
+  },
+  "1756": {
+   "p": "La Matanza",
+   "l": "La Tablada",
+   "a": -34.67454,
+   "o": -58.52873,
+   "g": 1
+  },
+  "1757": {
+   "p": "La Matanza",
+   "l": "Gregorio de Laferrere",
+   "a": -34.7476,
+   "o": -58.59419,
+   "g": 2
+  },
+  "1758": {
+   "p": "La Matanza",
+   "l": "González Catán",
+   "a": -34.79922,
+   "o": -58.6254,
+   "g": 2
+  },
+  "1759": {
+   "p": "La Matanza",
+   "l": "González Catán",
+   "a": -34.77405,
+   "o": -58.62571,
+   "g": 2
+  },
+  "1761": {
+   "p": "La Matanza / Merlo",
+   "l": null,
+   "a": -34.7632,
+   "o": -58.71542,
+   "g": 0
+  },
+  "1763": {
+   "p": "La Matanza",
+   "l": "Virrey del Pino",
+   "a": -34.83765,
+   "o": -58.64697,
+   "g": 2
+  },
+  "1765": {
+   "p": "La Matanza",
+   "l": "Isidro Casanova",
+   "a": -34.71097,
+   "o": -58.58581,
+   "g": 1
+  },
+  "1766": {
+   "p": "La Matanza",
+   "l": "La Tablada",
+   "a": -34.68415,
+   "o": -58.53211,
+   "g": 1
+  },
+  "1768": {
+   "p": "La Matanza",
+   "l": "Villa Madero",
+   "a": -34.68893,
+   "o": -58.49876,
+   "g": 1
+  },
+  "1770": {
+   "p": "La Matanza",
+   "l": null,
+   "a": -34.70302,
+   "o": -58.51351,
+   "g": 1
+  },
+  "1771": {
+   "p": "La Matanza",
+   "l": "Tapiales",
+   "a": -34.70606,
+   "o": -58.49485,
+   "g": 1
+  },
+  "1772": {
+   "p": "La Matanza",
+   "l": "Villa Celina",
+   "a": -34.69435,
+   "o": -58.48436,
+   "g": 1
+  },
+  "1774": {
+   "p": "Moreno",
+   "l": "Trujui",
+   "a": -34.60378,
+   "o": -58.73089,
+   "g": 1
+  },
+  "1775": {
+   "p": "La Matanza",
+   "l": "Ciudad Evita",
+   "a": -34.71143,
+   "o": -58.53618,
+   "g": 1
+  },
+  "1776": {
+   "p": "Esteban Echeverría / La Plata",
+   "l": null,
+   "a": -34.81973,
+   "o": -58.28577,
+   "g": 2
+  },
+  "1778": {
+   "p": "La Matanza",
+   "l": "Ciudad Evita",
+   "a": -34.71438,
+   "o": -58.54423,
+   "g": 1
+  },
+  "1779": {
+   "p": "Quilmes",
+   "l": "Quilmes Oeste",
+   "a": -34.74403,
+   "o": -58.2894,
+   "g": 1
+  },
+  "1785": {
+   "p": "La Matanza",
+   "l": "Villa Luzuriaga",
+   "a": -34.68721,
+   "o": -58.59653,
+   "g": 1
+  },
+  "1786": {
+   "p": "La Matanza",
+   "l": "Veinte de Junio",
+   "a": -34.78036,
+   "o": -58.73801,
+   "g": 2
+  },
+  "1801": {
+   "p": "Ezeiza",
+   "l": "Canning",
+   "a": -34.87469,
+   "o": -58.50714,
+   "g": 2
+  },
+  "1802": {
+   "p": "Esteban Echeverría",
+   "l": "El Jagüel",
+   "a": -34.81586,
+   "o": -58.50856,
+   "g": 2
+  },
+  "1804": {
+   "p": "Esteban Echeverría / Ezeiza",
+   "l": null,
+   "a": -34.85105,
+   "o": -58.51905,
+   "g": 2
+  },
+  "1806": {
+   "p": "Ezeiza",
+   "l": "Tristán Suárez",
+   "a": -34.89096,
+   "o": -58.56655,
+   "g": 2
+  },
+  "1807": {
+   "p": "Esteban Echeverría",
+   "l": "Canning",
+   "a": -34.86432,
+   "o": -58.49822,
+   "g": 2
+  },
+  "1808": {
+   "p": "Cañuelas",
+   "l": "Vicente Casares",
+   "a": -34.96554,
+   "o": -58.65184,
+   "g": 2
+  },
+  "1812": {
+   "p": "Ezeiza",
+   "l": "Carlos Spegazzini",
+   "a": -34.91175,
+   "o": -58.59217,
+   "g": 2
+  },
+  "1814": {
+   "p": "Cañuelas",
+   "l": null,
+   "a": -35.0343,
+   "o": -58.76728,
+   "g": 2
+  },
+  "1815": {
+   "p": "Cañuelas",
+   "l": "Uribelarrea",
+   "a": -35.12383,
+   "o": -58.89204,
+   "g": 2
+  },
+  "1816": {
+   "p": "Cañuelas",
+   "l": "",
+   "a": -34.95633,
+   "o": -58.73336,
+   "g": 2
+  },
+  "1822": {
+   "p": "Lanús",
+   "l": "Valentín Alsina",
+   "a": -34.67141,
+   "o": -58.40905,
+   "g": 1
+  },
+  "1823": {
+   "p": "Lanús",
+   "l": "Lanús Este",
+   "a": -34.69885,
+   "o": -58.38199,
+   "g": 1
+  },
+  "1824": {
+   "p": "Lanús",
+   "l": null,
+   "a": -34.70867,
+   "o": -58.38837,
+   "g": 1
+  },
+  "1825": {
+   "p": "Lanús",
+   "l": "Monte Chingolo",
+   "a": -34.72959,
+   "o": -58.35422,
+   "g": 1
+  },
+  "1826": {
+   "p": "Lanús",
+   "l": "Remedios de Escalada de San Martín",
+   "a": -34.72591,
+   "o": -58.3967,
+   "g": 1
+  },
+  "1827": {
+   "p": "Lomas de Zamora",
+   "l": "Villa Fiorito",
+   "a": -34.70704,
+   "o": -58.43968,
+   "g": 1
+  },
+  "1828": {
+   "p": "Lomas de Zamora",
+   "l": null,
+   "a": -34.73604,
+   "o": -58.41176,
+   "g": 1
+  },
+  "1832": {
+   "p": "Berisso / Lomas de Zamora",
+   "l": null,
+   "a": -34.78249,
+   "o": -58.23448,
+   "g": 0
+  },
+  "1834": {
+   "p": "Lomas de Zamora",
+   "l": null,
+   "a": -34.7818,
+   "o": -58.3974,
+   "g": 1
+  },
+  "1835": {
+   "p": "Lomas de Zamora",
+   "l": "San José",
+   "a": -34.75984,
+   "o": -58.36846,
+   "g": 1
+  },
+  "1836": {
+   "p": "Lomas de Zamora",
+   "l": "Llavallol",
+   "a": -34.79307,
+   "o": -58.42628,
+   "g": 1
+  },
+  "1838": {
+   "p": "Esteban Echeverría",
+   "l": "Luis Guillón",
+   "a": -34.80264,
+   "o": -58.45068,
+   "g": 2
+  },
+  "1839": {
+   "p": "Esteban Echeverría",
+   "l": "9 de Abril",
+   "a": -34.75601,
+   "o": -58.48404,
+   "g": 2
+  },
+  "1842": {
+   "p": "Esteban Echeverría",
+   "l": null,
+   "a": -34.82361,
+   "o": -58.48157,
+   "g": 2
+  },
+  "1843": {
+   "p": "Almirante Brown",
+   "l": "San Francisco Solano",
+   "a": -34.78901,
+   "o": -58.3209,
+   "g": 1
+  },
+  "1844": {
+   "p": "Lomas de Zamora",
+   "l": "San José",
+   "a": -34.76625,
+   "o": -58.36216,
+   "g": 1
+  },
+  "1845": {
+   "p": "Almirante Brown",
+   "l": "Partido de Almirante Brown",
+   "a": -34.90289,
+   "o": -58.39966,
+   "g": 2
+  },
+  "1846": {
+   "p": "Almirante Brown",
+   "l": null,
+   "a": -34.79707,
+   "o": -58.37338,
+   "g": 0
+  },
+  "1847": {
+   "p": "Almirante Brown",
+   "l": "Rafael Calzada",
+   "a": -34.79736,
+   "o": -58.36167,
+   "g": 1
+  },
+  "1848": {
+   "p": "Almirante Brown",
+   "l": "Ministro Rivadavia",
+   "a": -34.86002,
+   "o": -58.36031,
+   "g": 2
+  },
+  "1849": {
+   "p": "Almirante Brown / La Plata",
+   "l": null,
+   "a": -34.86594,
+   "o": -58.16846,
+   "g": 2
+  },
+  "1851": {
+   "p": "Almirante Brown",
+   "l": "Partido de Almirante Brown",
+   "a": -34.8166,
+   "o": -58.41929,
+   "g": 1
+  },
+  "1852": {
+   "p": "Almirante Brown / Presidente Perón",
+   "l": null,
+   "a": -34.85181,
+   "o": -58.39052,
+   "g": 0
+  },
+  "1853": {
+   "p": "Florencio Varela",
+   "l": "Villa Vatteone",
+   "a": -34.84218,
+   "o": -58.26294,
+   "g": 2
+  },
+  "1854": {
+   "p": "Almirante Brown",
+   "l": "Longchamps",
+   "a": -34.86073,
+   "o": -58.38918,
+   "g": 2
+  },
+  "1856": {
+   "p": "Almirante Brown",
+   "l": "Glew",
+   "a": -34.88834,
+   "o": -58.38279,
+   "g": 2
+  },
+  "1862": {
+   "p": "Presidente Perón",
+   "l": "Guernica",
+   "a": -34.91799,
+   "o": -58.38216,
+   "g": 1
+  },
+  "1864": {
+   "p": "San Vicente",
+   "l": "Alejandro Korn",
+   "a": -34.98141,
+   "o": -58.37673,
+   "g": 2
+  },
+  "1865": {
+   "p": "San Vicente",
+   "l": "San Vicente",
+   "a": -35.0259,
+   "o": -58.4224,
+   "g": 2
+  },
+  "1869": {
+   "p": "Avellaneda",
+   "l": "Gerli",
+   "a": -34.68876,
+   "o": -58.37724,
+   "g": 1
+  },
+  "1870": {
+   "p": "Avellaneda",
+   "l": null,
+   "a": -34.67363,
+   "o": -58.35796,
+   "g": 1
+  },
+  "1871": {
+   "p": "Avellaneda",
+   "l": "Dock Sud",
+   "a": -34.65013,
+   "o": -58.3449,
+   "g": 1
+  },
+  "1872": {
+   "p": "Avellaneda",
+   "l": "Sarandí",
+   "a": -34.6818,
+   "o": -58.34631,
+   "g": 1
+  },
+  "1873": {
+   "p": "Avellaneda",
+   "l": "Avellaneda",
+   "a": -34.67533,
+   "o": -58.36674,
+   "g": 1
+  },
+  "1874": {
+   "p": "Avellaneda",
+   "l": "Villa Domínico",
+   "a": -34.69458,
+   "o": -58.33046,
+   "g": 1
+  },
+  "1875": {
+   "p": "Avellaneda",
+   "l": "Wilde",
+   "a": -34.70408,
+   "o": -58.31721,
+   "g": 1
+  },
+  "1876": {
+   "p": "Quilmes",
+   "l": null,
+   "a": -34.71389,
+   "o": -58.29963,
+   "g": 1
+  },
+  "1877": {
+   "p": "Quilmes",
+   "l": "Quilmes",
+   "a": -34.72082,
+   "o": -58.2728,
+   "g": 1
+  },
+  "1878": {
+   "p": "Berisso / Quilmes",
+   "l": null,
+   "a": -34.80767,
+   "o": -58.08093,
+   "g": 0
+  },
+  "1879": {
+   "p": "Quilmes",
+   "l": "Quilmes Oeste",
+   "a": -34.74605,
+   "o": -58.29913,
+   "g": 1
+  },
+  "1880": {
+   "p": "Berazategui",
+   "l": null,
+   "a": -34.82764,
+   "o": -58.18029,
+   "g": 2
+  },
+  "1881": {
+   "p": "Almirante Brown / Quilmes",
+   "l": null,
+   "a": -34.77923,
+   "o": -58.30789,
+   "g": 1
+  },
+  "1882": {
+   "p": "Quilmes",
+   "l": null,
+   "a": -34.75158,
+   "o": -58.24938,
+   "g": 1
+  },
+  "1883": {
+   "p": "Quilmes",
+   "l": "Quilmes Oeste",
+   "a": -34.74204,
+   "o": -58.28582,
+   "g": 1
+  },
+  "1884": {
+   "p": "Berazategui",
+   "l": null,
+   "a": -34.77183,
+   "o": -58.21683,
+   "g": 2
+  },
+  "1885": {
+   "p": "Berazategui",
+   "l": "Plátanos",
+   "a": -34.78181,
+   "o": -58.17019,
+   "g": 2
+  },
+  "1886": {
+   "p": "Berazategui",
+   "l": "Ranelagh",
+   "a": -34.78779,
+   "o": -58.20319,
+   "g": 2
+  },
+  "1888": {
+   "p": "Cañuelas / Florencio Varela",
+   "l": null,
+   "a": -34.86565,
+   "o": -58.31848,
+   "g": 2
+  },
+  "1889": {
+   "p": "Florencio Varela",
+   "l": "Bosques",
+   "a": -34.81661,
+   "o": -58.23131,
+   "g": 2
+  },
+  "1890": {
+   "p": "Berazategui",
+   "l": "Juan María Gutiérrez",
+   "a": -34.83391,
+   "o": -58.18381,
+   "g": 2
+  },
+  "1891": {
+   "p": "Florencio Varela",
+   "l": "Ingeniero Juan Allan",
+   "a": -34.86668,
+   "o": -58.19856,
+   "g": 2
+  },
+  "1893": {
+   "p": "Florencio Varela",
+   "l": "Ingeniero Juan Allan",
+   "a": -34.87217,
+   "o": -58.20141,
+   "g": 2
+  },
+  "1894": {
+   "p": "Berazategui / La Plata",
+   "l": null,
+   "a": -34.84382,
+   "o": -58.08986,
+   "g": 2
+  },
+  "1895": {
+   "p": "La Plata",
+   "l": "Arturo Seguí",
+   "a": -34.89135,
+   "o": -58.13194,
+   "g": 2
+  },
+  "1896": {
+   "p": "La Plata",
+   "l": null,
+   "a": -34.88646,
+   "o": -58.04553,
+   "g": 2
+  },
+  "1897": {
+   "p": "La Plata",
+   "l": "Manuel B. Gonnet",
+   "a": -34.88185,
+   "o": -58.01032,
+   "g": 2
+  },
+  "1900": {
+   "p": "Ensenada / La Plata",
+   "l": null,
+   "a": -34.9387,
+   "o": -57.95736,
+   "g": 2
+  },
+  "1901": {
+   "p": "La Plata",
+   "l": null,
+   "a": -34.95837,
+   "o": -58.03368,
+   "g": 2
+  },
+  "1902": {
+   "p": "La Plata",
+   "l": "La Plata",
+   "a": -34.9043,
+   "o": -57.95221,
+   "g": 2
+  },
+  "1903": {
+   "p": "La Plata",
+   "l": null,
+   "a": -34.94281,
+   "o": -58.05076,
+   "g": 2
+  },
+  "1906": {
+   "p": "La Plata",
+   "l": "Tolosa",
+   "a": -34.89422,
+   "o": -57.98312,
+   "g": 2
+  },
+  "1907": {
+   "p": "La Plata",
+   "l": null,
+   "a": -34.96894,
+   "o": -57.86798,
+   "g": 2
+  },
+  "1909": {
+   "p": "La Plata",
+   "l": "Arana",
+   "a": -34.9996,
+   "o": -57.89247,
+   "g": 2
+  },
+  "1911": {
+   "p": "Magdalena",
+   "l": "",
+   "a": -35.06665,
+   "o": -57.73445,
+   "g": null
+  },
+  "1913": {
+   "p": "Magdalena",
+   "l": "",
+   "a": -35.07092,
+   "o": -57.51958,
+   "g": null
+  },
+  "1914": {
+   "p": "La Plata",
+   "l": "Villa Elvira",
+   "a": -34.93726,
+   "o": -57.91966,
+   "g": 2
+  },
+  "1917": {
+   "p": "Punta Indio",
+   "l": "",
+   "a": -35.32172,
+   "o": -57.27742,
+   "g": null
+  },
+  "1923": {
+   "p": "Berisso",
+   "l": null,
+   "a": -34.8934,
+   "o": -57.8849,
+   "g": 2
+  },
+  "1925": {
+   "p": "Ensenada",
+   "l": null,
+   "a": -34.8748,
+   "o": -57.92868,
+   "g": 2
+  },
+  "1929": {
+   "p": "Ensenada",
+   "l": "Isla Santiago",
+   "a": -34.84552,
+   "o": -57.89478,
+   "g": 2
+  },
+  "1931": {
+   "p": "Ensenada",
+   "l": "Punta Lara",
+   "a": -34.80982,
+   "o": -57.9838,
+   "g": 2
+  },
+  "1980": {
+   "p": "Brandsen",
+   "l": null,
+   "a": -35.11817,
+   "o": -58.2222,
+   "g": 2
+  },
+  "1981": {
+   "p": "Brandsen",
+   "l": "Oliden",
+   "a": -35.18448,
+   "o": -57.94908,
+   "g": 2
+  },
+  "1983": {
+   "p": "Brandsen",
+   "l": "Gómez",
+   "a": -35.06754,
+   "o": -58.16604,
+   "g": 2
+  },
+  "1984": {
+   "p": "San Vicente",
+   "l": "Domselaar",
+   "a": -35.07389,
+   "o": -58.29046,
+   "g": 2
+  },
+  "1986": {
+   "p": "Brandsen",
+   "l": null,
+   "a": -35.31935,
+   "o": -58.17465,
+   "g": 2
+  },
+  "1987": {
+   "p": "General Paz",
+   "l": "Ranchos",
+   "a": -35.5154,
+   "o": -58.31785,
+   "g": null
+  },
+  "2800": {
+   "p": "Zárate",
+   "l": null,
+   "a": -34.11196,
+   "o": -59.02157,
+   "g": 2
+  },
+  "2801": {
+   "p": "Zárate",
+   "l": "Escalada",
+   "a": -34.15815,
+   "o": -59.11367,
+   "g": 2
+  },
+  "2804": {
+   "p": "Campana",
+   "l": "Barrio Los Pioneros (Barrio Tavella)",
+   "a": -34.25252,
+   "o": -58.95974,
+   "g": 2
+  },
+  "2806": {
+   "p": "Zárate",
+   "l": "Lima",
+   "a": -34.04479,
+   "o": -59.19615,
+   "g": 2
+  },
+  "2812": {
+   "p": "Exaltación de la Cruz",
+   "l": null,
+   "a": -34.37129,
+   "o": -59.08802,
+   "g": 2
+  },
+  "2813": {
+   "p": "Exaltación de la Cruz",
+   "l": "Arroyo de la Cruz",
+   "a": -34.33021,
+   "o": -59.11397,
+   "g": 2
+  },
+  "6608": {
+   "p": "Luján",
+   "l": "Olivera",
+   "a": -34.62789,
+   "o": -59.2552,
+   "g": 2
+  },
+  "6700": {
+   "p": "Luján",
+   "l": null,
+   "a": -34.55856,
+   "o": -59.11427,
+   "g": 2
+  },
+  "6701": {
+   "p": "Luján",
+   "l": "Carlos Keen",
+   "a": -34.48675,
+   "o": -59.21955,
+   "g": 2
+  },
+  "6703": {
+   "p": "Luján",
+   "l": "Torres",
+   "a": -34.43099,
+   "o": -59.12786,
+   "g": 2
+  },
+  "6705": {
+   "p": "San Andrés de Giles",
+   "l": "",
+   "a": -34.43422,
+   "o": -59.26131,
+   "g": null
+  },
+  "6706": {
+   "p": "Luján",
+   "l": null,
+   "a": -34.58688,
+   "o": -59.1784,
+   "g": 2
+  },
+  "6708": {
+   "p": "Luján",
+   "l": "Open Door",
+   "a": -34.49149,
+   "o": -59.07751,
+   "g": 2
+  },
+  "6712": {
+   "p": "Luján",
+   "l": "Cortines",
+   "a": -34.55655,
+   "o": -59.20399,
+   "g": 2
+  }
+ },
+ "cobertura": {
+  "centro": [
+   -34.6037699996038,
+   -58.3815970890394
+  ],
+  "umbral_km": 35,
+  "fijos": [
+   "Escobar",
+   "Pilar",
+   "Tigre"
+  ],
+  "partidos": {
+   "Almirante Brown": 0,
+   "Avellaneda": 1,
+   "Berazategui": 2,
+   "Berisso": 2,
+   "Brandsen": 2,
+   "Campana": 2,
+   "Cañuelas": 2,
+   "Ensenada": 2,
+   "Escobar": 1,
+   "Esteban Echeverría": 2,
+   "Exaltación de la Cruz": 2,
+   "Ezeiza": 2,
+   "Florencio Varela": 2,
+   "General Las Heras": 2,
+   "General Rodríguez": 2,
+   "General San Martín": 1,
+   "Hurlingham": 1,
+   "Ituzaingó": 2,
+   "José C. Paz": 2,
+   "La Matanza": 0,
+   "La Plata": 2,
+   "Lanús": 1,
+   "Lomas de Zamora": 1,
+   "Luján": 2,
+   "Malvinas Argentinas": 2,
+   "Marcos Paz": 2,
+   "Merlo": 0,
+   "Moreno": 0,
+   "Morón": 1,
+   "Pilar": 1,
+   "Presidente Perón": 1,
+   "Quilmes": 1,
+   "San Fernando": 1,
+   "San Isidro": 1,
+   "San Miguel": 1,
+   "San Vicente": 2,
+   "Tigre": 1,
+   "Tres de Febrero": 1,
+   "Vicente López": 1,
+   "Zárate": 2
+  },
+  "localidades": {
+   "Almirante Brown|Adrogué": 2,
+   "Almirante Brown|Burzaco": 2,
+   "Almirante Brown|Claypole": 2,
+   "Almirante Brown|Don Orione": 2,
+   "Almirante Brown|Glew": 2,
+   "Almirante Brown|José Mármol": 1,
+   "Almirante Brown|Longchamps": 2,
+   "Almirante Brown|Malvinas Argentinas": 1,
+   "Almirante Brown|Ministro Rivadavia": 2,
+   "Almirante Brown|Rafael Calzada": 1,
+   "Almirante Brown|San Francisco Solano": 1,
+   "Almirante Brown|San José": 1,
+   "La Matanza|20 de Junio": 2,
+   "La Matanza|Aldo Bonzi": 1,
+   "La Matanza|Ciudad Evita": 1,
+   "La Matanza|González Catán": 2,
+   "La Matanza|Gregorio de Laferrere": 2,
+   "La Matanza|Isidro Casanova": 1,
+   "La Matanza|La Tablada": 1,
+   "La Matanza|Lomas del Mirador": 1,
+   "La Matanza|Rafael Castillo": 2,
+   "La Matanza|Ramos Mejía": 1,
+   "La Matanza|San Justo": 1,
+   "La Matanza|Tapiales": 1,
+   "La Matanza|Villa Eduardo Madero": 1,
+   "La Matanza|Villa Luzuriaga": 1,
+   "La Matanza|Virrey del Pino": 2,
+   "Merlo|Libertad": 1,
+   "Merlo|Mariano Acosta": 2,
+   "Merlo|Merlo": 1,
+   "Merlo|Pontevedra": 1,
+   "Merlo|San Antonio de Padua": 1,
+   "Moreno|Cuartel V": 2,
+   "Moreno|Francisco Álvarez": 2,
+   "Moreno|La Reja": 2,
+   "Moreno|Moreno": 2,
+   "Moreno|Paso del Rey": 2,
+   "Moreno|Trujui": 1
+  },
+  "vecinos": {
+   "Almirante Brown": [
+    [
+     -34.79737,
+     -58.38845,
+     2
+    ],
+    [
+     -34.82817,
+     -58.39103,
+     2
+    ],
+    [
+     -34.79756,
+     -58.3352,
+     2
+    ],
+    [
+     -34.81929,
+     -58.34185,
+     2
+    ],
+    [
+     -34.88834,
+     -58.38279,
+     2
+    ],
+    [
+     -34.78632,
+     -58.36984,
+     1
+    ],
+    [
+     -34.86073,
+     -58.38918,
+     2
+    ],
+    [
+     -34.81876,
+     -58.42339,
+     1
+    ],
+    [
+     -34.84402,
+     -58.36275,
+     2
+    ],
+    [
+     -34.79736,
+     -58.36167,
+     1
+    ],
+    [
+     -34.78565,
+     -58.31957,
+     1
+    ],
+    [
+     -34.76363,
+     -58.34339,
+     1
+    ]
+   ],
+   "La Matanza": [
+    [
+     -34.77615,
+     -58.72957,
+     2
+    ],
+    [
+     -34.70698,
+     -58.51917,
+     1
+    ],
+    [
+     -34.71577,
+     -58.53495,
+     1
+    ],
+    [
+     -34.77303,
+     -58.64404,
+     2
+    ],
+    [
+     -34.74699,
+     -58.58926,
+     2
+    ],
+    [
+     -34.71097,
+     -58.58581,
+     1
+    ],
+    [
+     -34.68646,
+     -58.52565,
+     1
+    ],
+    [
+     -34.66528,
+     -58.53177,
+     1
+    ],
+    [
+     -34.7091,
+     -58.62563,
+     2
+    ],
+    [
+     -34.6455,
+     -58.55967,
+     1
+    ],
+    [
+     -34.68114,
+     -58.56374,
+     1
+    ],
+    [
+     -34.69905,
+     -58.50786,
+     1
+    ],
+    [
+     -34.68813,
+     -58.49317,
+     1
+    ],
+    [
+     -34.66353,
+     -58.58239,
+     1
+    ],
+    [
+     -34.83765,
+     -58.64697,
+     2
+    ]
+   ],
+   "Merlo": [
+    [
+     -34.69864,
+     -58.69023,
+     1
+    ],
+    [
+     -34.72292,
+     -58.79541,
+     2
+    ],
+    [
+     -34.66697,
+     -58.72795,
+     1
+    ],
+    [
+     -34.75026,
+     -58.70126,
+     1
+    ],
+    [
+     -34.66267,
+     -58.69813,
+     1
+    ]
+   ],
+   "Moreno": [
+    [
+     -34.54882,
+     -58.80988,
+     2
+    ],
+    [
+     -34.63319,
+     -58.85547,
+     2
+    ],
+    [
+     -34.63901,
+     -58.82669,
+     2
+    ],
+    [
+     -34.64691,
+     -58.78893,
+     2
+    ],
+    [
+     -34.65313,
+     -58.76124,
+     2
+    ],
+    [
+     -34.59074,
+     -58.75563,
+     1
+    ]
+   ]
+  }
+ }
+}
