@@ -9,6 +9,7 @@ Copia de seguridad, hecha el 04/12/2026, de todo lo público que la web de ELIKE
 | `praxis-media/elike/` | Fotos, videos, logo y datos (`elike-datos.json`, `elike-ficha.json`) de ELIKE, versión más nueva | Carpeta `elike/` del repo público `github.com/mateoquirogav/praxis-media` (commit en `COMMIT_ORIGEN.txt`). El repo es compartido con otros clientes de PRAXIS: se copió **solo** la carpeta de ELIKE. |
 | `en-vivo/praxis-cdn/i6s6ap.js` | Script del panel de instalaciones y de los bloques de la web (compara-ficha, hero, etc.) | `praxis-cdn.mateo11jesusquiroga.workers.dev/i6s6ap.js` |
 | `en-vivo/praxis-ediciones/i6s6ap.json` | "Ediciones": textos y configuración de los bloques | `praxis-ediciones.pages.dev/e/i6s6ap` |
+| `en-vivo/praxis-manuales/manuales.json` | Lista de manuales que muestra la web | `elike-manuales.praxis-estudio.pages.dev/manuales.json` |
 | `en-vivo/media-fijada/<commit>/…` | Los archivos de `praxis-media` en la versión exacta (commit fijado) que usa hoy la web | jsDelivr, a partir de las referencias dentro del script y las ediciones |
 | `en-vivo/SHA256SUMS`, `en-vivo/fecha.txt` | Huellas y fecha de la descarga | — |
 

@@ -15,6 +15,11 @@ curl -fsSL -H "Referer: $REF" -H "Origin: https://www.elike.com.ar" \
 curl -fsSL -H "Referer: $REF" -H "Origin: https://www.elike.com.ar" \
   "https://praxis-ediciones.pages.dev/e/i6s6ap" -o "$D/praxis-ediciones/i6s6ap.json"
 
+# 2b) Lista de manuales (sitio aparte de PRAXIS)
+mkdir -p "$D/praxis-manuales"
+curl -fsSL -H "Referer: $REF" "https://elike-manuales.praxis-estudio.pages.dev/manuales.json" \
+  -o "$D/praxis-manuales/manuales.json" || echo "No se pudo bajar manuales.json" >&2
+
 # 3) Fotos, videos y datos con la versión exacta (commit fijado) que usa hoy la web
 grep -ohE 'praxis-media@[0-9a-f]{7,40}/[A-Za-z0-9._/-]+' \
   "$D/praxis-cdn/i6s6ap.js" "$D/praxis-ediciones/i6s6ap.json" | sort -u > "$D/media-fijada/lista.txt" || true
