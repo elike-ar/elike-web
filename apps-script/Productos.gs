@@ -3,9 +3,9 @@
  * ---------------------------------------------------------------------------------------
  * Este archivo se SUMA al proyecto de Apps Script "Elike - Reclamos técnicos".
  *
- * La lista de productos del formulario del cliente y del panel sale de la hoja "Matriz"
- * de la planilla "Matriz única de cerraduras Elike" (cuenta de ELIKE). Un modelo nuevo
- * cargado en la matriz aparece solo, sin tocar código.
+ * La lista de productos del formulario del cliente y del panel sale de la pestaña "Matriz"
+ * de la planilla "Elike · Instalaciones (sistema PRAXIS)" (cuenta de ELIKE): la Matriz única
+ * de cerraduras. Un modelo nuevo cargado en la matriz aparece solo, sin tocar código.
  *
  * - productosModelos_(): una opción por MODELO ("Cerradura Inteligente Elike SEUL"),
  *   para el formulario del cliente y el campo "Producto" del reclamo.
@@ -13,7 +13,7 @@
  *   registro de reemplazos de unidades (importa para el stock).
  * - Alarma, Sensor / accesorio y Otro producto quedan fijos al final (no están en la matriz).
  *
- * Configuración: propiedad del script MATRIZ_SHEET_ID = ID de la planilla de la matriz
+ * Configuración: propiedad del script MATRIZ_SHEET_ID = ID de la planilla de Instalaciones
  * (Configuración del proyecto → Propiedades del script).
  * Si la matriz no se puede leer, usa la lista de respaldo de abajo (la de siempre).
  * La lista queda en caché 10 minutos. Para ver un cambio de la matriz al instante,
