@@ -59,7 +59,8 @@ function api_(req) {
         estados: ESTADOS,
         estadosFinales: ESTADOS_FINALES,
         editables: EDITABLES,
-        productos: productos_(),
+        productos: productosModelos_(!!req.refrescar),
+        productosSku: productosSku_(),
         tiposFalla: TIPOS_FALLA,
         tecnicos: datosInstalaciones_(!!req.refrescar).tecnicos
       };
