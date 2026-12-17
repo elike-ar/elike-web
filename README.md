@@ -50,11 +50,28 @@ Apps Script "Elike - Reclamos técnicos" (cuenta gustavo.retegui@elike-ar.com)
 
 ### Productos (Matriz única de cerraduras)
 
-La lista de productos sale de la hoja **Matriz** de la planilla *Matriz única de cerraduras Elike* (cuenta de ELIKE), con `apps-script/Productos.gs`. Un modelo nuevo cargado en la matriz aparece solo (caché de 10 minutos; `refrescarProductos()` lo fuerza).
+La lista de productos sale de la **Matriz única de cerraduras** (ver la sección de abajo), con `apps-script/Productos.gs`. Un modelo nuevo cargado en la matriz aparece solo (caché de 10 minutos; `refrescarProductos()` lo fuerza).
 
 - **Formulario del cliente y reclamo**: una opción por modelo (`Cerradura Inteligente Elike SEUL`), más Alarma, Sensor / accesorio y Otro producto.
 - **Reemplazos y producto entregado**: una opción por SKU (`Elike Seul Negro · LK0276-B`). Al registrar un reemplazo desde un reclamo, si el modelo tiene un solo SKU se completa solo; si tiene varios, se elige a mano.
-- Configuración: propiedad del script `MATRIZ_SHEET_ID` con el ID de la planilla, y en `Código.gs` la función `productos_()` devuelve `productosModelos_()`. Si la matriz no se puede leer, se usa la lista de respaldo de `Productos.gs`.
+- Configuración: propiedad del script `MATRIZ_SHEET_ID` = ID de la planilla *Elike · Instalaciones (sistema PRAXIS)* (lee su pestaña **Matriz**), y en `Código.gs` la función `productos_()` devuelve `productosModelos_()`. Si la matriz no se puede leer, se usa la lista de respaldo de `Productos.gs`.
+
+## Matriz única de cerraduras
+
+Hay **una sola** matriz: la pestaña **Matriz** de la planilla *Elike · Instalaciones (sistema PRAXIS)* (cuenta gustavo.retegui@elike-ar.com). Una fila por SKU, una columna por dato; cada fila con su Estado (*Revisado*). Todo lo que muestra datos de cerraduras sale de ahí:
+
+| Qué | Cómo lee la matriz |
+|---|---|
+| Comparador (`/comparador`) y test de compatibilidad (`/test-de-compatibilidad`) | Worker de Cloudflare **elike-matriz** (cron cada 10 min) → pide la matriz al Apps Script (`?accion=matriz`) → si cambió, regenera `elike-datos.json` en el bucket R2 **elike-medios** (`medios.elike.com.ar`), guardando una copia en `respaldo/`. Si `elike-datos.json` trae la comparativa con `fuente: matriz`, la web no consulta la pestaña *Comparativa*. |
+| Asesor IA de respond.io | El mismo Worker publica `matriz_cerraduras.md` y `compatibilidad_puertas.md`. |
+| Sistema de reclamos (formulario, panel, reemplazos) | `apps-script/Productos.gs` (propiedad `MATRIZ_SHEET_ID`). |
+| Fichas de producto en Tiendanube | **A mano.** La tabla `ek2-spec` de cada descripción (Accesos, Conectividad, Seguridad, Construcción, Energía) es texto de Tiendanube; el bloque *Medidas* lo agrega la web desde los datos. Si cambia en la matriz algo que figura en una ficha, hay que editar la ficha. |
+
+Criterios para las fichas:
+- Una página con varias versiones (SKU) muestra las dos cuando un dato cambia entre ellas: *Bluetooth (Paris) / WiFi (Paris Doble Huella)*; si las versiones se llaman igual, *WiFi o Bluetooth (según versión)* y *Tuya (versión WiFi) / TTLock (versión Bluetooth)* (Boston, Budapest).
+- Para editar la tabla en el admin de Tiendanube hay que escribir sobre la celda (el editor descarta los cambios que no vienen del teclado).
+
+El archivo `Matriz-unica-cerraduras-Elike.xlsx` (Drive personal, 14/12/2026) es el borrador del que salió la matriz: **no** es fuente de nada.
 
 ### Reemplazos de unidades
 
