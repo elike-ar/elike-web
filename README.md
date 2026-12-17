@@ -48,6 +48,14 @@ Apps Script "Elike - Reclamos técnicos" (cuenta gustavo.retegui@elike-ar.com)
 - **Vínculo con la instalación**: cada reclamo busca automáticamente su instalación ELIKE por **teléfono** (normalizado: +54, 9, 0 y 15 no importan). Si no coincide, se busca a mano (ELK-xxxx, nombre o teléfono) y se vincula. Los vínculos manuales quedan en la hoja *Vínculos* de la planilla de reclamos.
 - Cada cambio queda en la hoja *Historial* con quién lo hizo.
 
+### Productos (Matriz única de cerraduras)
+
+La lista de productos sale de la hoja **Matriz** de la planilla *Matriz única de cerraduras Elike* (cuenta de ELIKE), con `apps-script/Productos.gs`. Un modelo nuevo cargado en la matriz aparece solo (caché de 10 minutos; `refrescarProductos()` lo fuerza).
+
+- **Formulario del cliente y reclamo**: una opción por modelo (`Cerradura Inteligente Elike SEUL`), más Alarma, Sensor / accesorio y Otro producto.
+- **Reemplazos y producto entregado**: una opción por SKU (`Elike Seul Negro · LK0276-B`). Al registrar un reemplazo desde un reclamo, si el modelo tiene un solo SKU se completa solo; si tiene varios, se elige a mano.
+- Configuración: propiedad del script `MATRIZ_SHEET_ID` con el ID de la planilla, y en `Código.gs` la función `productos_()` devuelve `productosModelos_()`. Si la matriz no se puede leer, se usa la lista de respaldo de `Productos.gs`.
+
 ### Reemplazos de unidades
 
 Pestaña **Reemplazos de unidades** del panel y hoja **Reemplazos** de la planilla (`apps-script/Reemplazos.gs`). Una fila por unidad reemplazada (RP-0001…):

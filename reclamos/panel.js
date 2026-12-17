@@ -416,6 +416,21 @@
     return html;
   }
 
+  // Unidades físicas (reemplazos y producto entregado): un SKU por opción, sale de la
+  // Matriz de cerraduras. Si la API todavía no manda productosSku, usa la lista de modelos.
+  function productosSku() {
+    var s = S.cfg.productosSku;
+    return s && s.length ? s.map(function (x) { return x.label; }) : S.cfg.productos;
+  }
+  // Del modelo del reclamo al SKU: si el modelo tiene un solo SKU lo elige; si tiene
+  // varios (Seúl negro/plata, Boston WiFi/BT…) lo deja vacío para que se elija a mano.
+  function skuDeModelo(modelo) {
+    var s = S.cfg.productosSku;
+    if (!modelo || !s || !s.length) return modelo || '';
+    var m = s.filter(function (x) { return x.modelo === modelo; });
+    return m.length === 1 ? m[0].label : (m.length ? '' : modelo);
+  }
+
   function campo(k, label, html, full) {
     return '<div' + (full ? ' class="erc-full"' : '') + '><label for="erc-f-' + k + '">' + esc(label) + '</label>' + html + '</div>';
   }
@@ -488,7 +503,7 @@
       campo('diagnostico', 'Diagnóstico', '<textarea id="erc-f-diagnostico" data-k="diagnostico">' + esc(r.diagnostico) + '</textarea>') +
       campo('solucion', 'Solución adoptada', '<textarea id="erc-f-solucion" data-k="solucion">' + esc(r.solucion) + '</textarea>') +
       campo('cambio', '¿Cambio de producto?', '<select id="erc-f-cambio" data-k="cambio">' + opciones(['Sí', 'No'], r.cambio, '—') + '</select>') +
-      campo('productoNuevo', 'Producto entregado en cambio', '<select id="erc-f-productoNuevo" data-k="productoNuevo">' + opciones(cfg.productos, r.productoNuevo, '—') + '</select>') +
+      campo('productoNuevo', 'Producto entregado en cambio', '<select id="erc-f-productoNuevo" data-k="productoNuevo">' + opciones(productosSku(), r.productoNuevo, '—') + '</select>') +
       campo('fechaCambio', 'Fecha del cambio', '<input id="erc-f-fechaCambio" type="date" data-k="fechaCambio" data-tipo="fecha" value="' + inputFecha(r.fechaCambio) + '">') +
       '<div></div>' +
       campo('mensajeCliente', 'Mensaje para el cliente (lo ve en la página de seguimiento)', '<textarea id="erc-f-mensajeCliente" data-k="mensajeCliente">' + esc(r.mensajeCliente) + '</textarea>', true) +
@@ -708,7 +723,7 @@
     var inst = S.det.data.instalaciones[0] || {};
     abrirRp({
       fecha: hoyISO(), reclamo: r.id, cliente: r.nombre, whatsapp: r.whatsapp, canal: r.canal, pedido: r.pedido,
-      elk: inst.num || '', productoRetirado: r.producto, productoEntregado: r.productoNuevo || r.producto,
+      elk: inst.num || '', productoRetirado: skuDeModelo(r.producto), productoEntregado: r.productoNuevo || skuDeModelo(r.producto),
       tipoFalla: r.tipoFalla, diagnostico: r.diagnostico, tecnico: r.tecnico || inst.instalador || '', devolucion: 'Pendiente'
     });
   }
@@ -732,8 +747,8 @@
       '<div class="erc-sec">Unidades</div><div class="erc-two">' +
       c('fecha', 'Fecha del reemplazo *', '<input id="erc-f-rp-fecha" type="date" data-rp-k="fecha" value="' + inputFecha(d.fecha || hoyISO()) + '">') +
       c('origen', 'Origen de la unidad nueva *', sel('origen', RP_ORIGENES, '— Elegí —')) +
-      c('productoRetirado', 'Producto retirado (con falla) *', sel('productoRetirado', cfg.productos, '— Elegí —')) +
-      c('productoEntregado', 'Producto entregado', sel('productoEntregado', cfg.productos, '—')) +
+      c('productoRetirado', 'Producto retirado (con falla) *', sel('productoRetirado', productosSku(), '— Elegí —')) +
+      c('productoEntregado', 'Producto entregado', sel('productoEntregado', productosSku(), '—')) +
       c('tecnico', 'Técnico / instalador', sel('tecnico', tecnicos, '— Sin asignar —')) +
       c('elk', 'Instalación ELK', inp('elk', ' placeholder="ELK-1036"')) +
       '</div>' +
